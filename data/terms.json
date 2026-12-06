@@ -1,0 +1,5962 @@
+{
+ "sentences_per_tour": {
+  "pga": 2728,
+  "lpga": 845,
+  "liv": 2310,
+  "dpwt": 365
+ },
+ "terms": [
+  {
+   "term": "players",
+   "total": 623,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 272,
+    "liv": 222,
+    "dpwt": 32,
+    "lpga": 97
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "play",
+   "total": 345,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 165,
+    "liv": 92,
+    "dpwt": 34,
+    "lpga": 54
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "money",
+   "total": 280,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 110,
+    "liv": 152,
+    "dpwt": 11,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "events",
+   "total": 265,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 131,
+    "liv": 74,
+    "dpwt": 34,
+    "lpga": 26
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "event",
+   "total": 227,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 110,
+    "liv": 56,
+    "dpwt": 21,
+    "lpga": 40
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "player",
+   "total": 187,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 77,
+    "liv": 38,
+    "dpwt": 7,
+    "lpga": 65
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "top",
+   "total": 171,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 83,
+    "liv": 48,
+    "dpwt": 17,
+    "lpga": 23
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "playing",
+   "total": 142,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 79,
+    "liv": 40,
+    "dpwt": 12,
+    "lpga": 11
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "course",
+   "total": 130,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 67,
+    "liv": 30,
+    "dpwt": 2,
+    "lpga": 31
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "pro",
+   "total": 130,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 86,
+    "liv": 17,
+    "dpwt": 5,
+    "lpga": 22
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "don",
+   "total": 130,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 48,
+    "liv": 59,
+    "dpwt": 6,
+    "lpga": 17
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "average",
+   "total": 128,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 84,
+    "liv": 3,
+    "dpwt": 1,
+    "lpga": 40
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "played",
+   "total": 124,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 64,
+    "liv": 26,
+    "dpwt": 12,
+    "lpga": 22
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "won",
+   "total": 119,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 60,
+    "liv": 32,
+    "dpwt": 18,
+    "lpga": 9
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "majors",
+   "total": 109,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 49,
+    "liv": 36,
+    "dpwt": 18,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "rahm",
+   "total": 109,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 29,
+    "liv": 72,
+    "dpwt": 8,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "pgat",
+   "total": 106,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 66,
+    "liv": 28,
+    "dpwt": 9,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "game",
+   "total": 103,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 56,
+    "liv": 30,
+    "dpwt": 3,
+    "lpga": 14
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "watch",
+   "total": 103,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 39,
+    "liv": 28,
+    "dpwt": 4,
+    "lpga": 32
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "open",
+   "total": 98,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 52,
+    "liv": 20,
+    "dpwt": 11,
+    "lpga": 15
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "pros",
+   "total": 90,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 62,
+    "liv": 6,
+    "dpwt": 2,
+    "lpga": 20
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "went",
+   "total": 89,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 22,
+    "liv": 58,
+    "dpwt": 4,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "courses",
+   "total": 88,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 49,
+    "liv": 18,
+    "dpwt": 7,
+    "lpga": 14
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "big",
+   "total": 85,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 35,
+    "liv": 36,
+    "dpwt": 8,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "great",
+   "total": 85,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 29,
+    "liv": 33,
+    "dpwt": 7,
+    "lpga": 16
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "major",
+   "total": 81,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 37,
+    "liv": 24,
+    "dpwt": 7,
+    "lpga": 13
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "win",
+   "total": 81,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 43,
+    "liv": 15,
+    "dpwt": 12,
+    "lpga": 11
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "making",
+   "total": 77,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 42,
+    "liv": 27,
+    "dpwt": 4,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "tournaments",
+   "total": 77,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 28,
+    "liv": 26,
+    "dpwt": 6,
+    "lpga": 17
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "swing",
+   "total": 77,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 34,
+    "liv": 1,
+    "dpwt": 1,
+    "lpga": 41
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "tournament",
+   "total": 76,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 34,
+    "liv": 21,
+    "dpwt": 3,
+    "lpga": 18
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "let",
+   "total": 75,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 32,
+    "liv": 31,
+    "dpwt": 5,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "reason",
+   "total": 70,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 30,
+    "liv": 24,
+    "dpwt": 4,
+    "lpga": 12
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "least",
+   "total": 70,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 27,
+    "liv": 30,
+    "dpwt": 5,
+    "lpga": 8
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "professional",
+   "total": 70,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 45,
+    "liv": 18,
+    "dpwt": 3,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "less",
+   "total": 69,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 27,
+    "liv": 32,
+    "dpwt": 2,
+    "lpga": 8
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "bryson",
+   "total": 69,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 53,
+    "dpwt": 2,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "season",
+   "total": 68,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 36,
+    "liv": 12,
+    "dpwt": 12,
+    "lpga": 8
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "without",
+   "total": 68,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 28,
+    "liv": 30,
+    "dpwt": 4,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "long",
+   "total": 67,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 25,
+    "liv": 32,
+    "dpwt": 3,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "hit",
+   "total": 66,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 43,
+    "liv": 8,
+    "dpwt": 0,
+    "lpga": 15
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "rory",
+   "total": 66,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 29,
+    "liv": 27,
+    "dpwt": 10,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "card",
+   "total": 66,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 46,
+    "liv": 9,
+    "dpwt": 10,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "week",
+   "total": 65,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 30,
+    "liv": 10,
+    "dpwt": 7,
+    "lpga": 18
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "trying",
+   "total": 65,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 26,
+    "liv": 29,
+    "dpwt": 1,
+    "lpga": 9
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "pay",
+   "total": 64,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 24,
+    "liv": 31,
+    "dpwt": 6,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "wins",
+   "total": 63,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 39,
+    "liv": 5,
+    "dpwt": 12,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "korn",
+   "total": 63,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 47,
+    "liv": 3,
+    "dpwt": 8,
+    "lpga": 5
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "team",
+   "total": 62,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 17,
+    "liv": 37,
+    "dpwt": 3,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "watching",
+   "total": 62,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 14,
+    "liv": 24,
+    "dpwt": 3,
+    "lpga": 21
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "ferry",
+   "total": 62,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 46,
+    "liv": 3,
+    "dpwt": 8,
+    "lpga": 5
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "korn ferry",
+   "total": 62,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 46,
+    "liv": 3,
+    "dpwt": 8,
+    "lpga": 5
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "anyone",
+   "total": 62,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 28,
+    "liv": 24,
+    "dpwt": 3,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "everyone",
+   "total": 62,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 28,
+    "liv": 25,
+    "dpwt": 2,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "amateur",
+   "total": 60,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 48,
+    "liv": 0,
+    "dpwt": 3,
+    "lpga": 9
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "club",
+   "total": 60,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 39,
+    "liv": 6,
+    "dpwt": 3,
+    "lpga": 12
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "scratch",
+   "total": 60,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 16,
+    "liv": 0,
+    "dpwt": 1,
+    "lpga": 43
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "shit",
+   "total": 59,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 23,
+    "liv": 29,
+    "dpwt": 4,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "ball",
+   "total": 59,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 39,
+    "liv": 4,
+    "dpwt": 3,
+    "lpga": 13
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "left",
+   "total": 58,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 30,
+    "liv": 26,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "end",
+   "total": 58,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 24,
+    "liv": 27,
+    "dpwt": 4,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "level",
+   "total": 57,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 39,
+    "liv": 9,
+    "dpwt": 2,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "different",
+   "total": 56,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 29,
+    "liv": 14,
+    "dpwt": 7,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "didn",
+   "total": 55,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 24,
+    "liv": 25,
+    "dpwt": 4,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "tiger",
+   "total": 54,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 40,
+    "liv": 13,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "shot",
+   "total": 54,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 31,
+    "liv": 11,
+    "dpwt": 2,
+    "lpga": 10
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "outside",
+   "total": 54,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 27,
+    "liv": 22,
+    "dpwt": 4,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "work",
+   "total": 54,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 24,
+    "liv": 22,
+    "dpwt": 6,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "league",
+   "total": 54,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 20,
+    "liv": 26,
+    "dpwt": 3,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "either",
+   "total": 54,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 19,
+    "liv": 26,
+    "dpwt": 4,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "makes",
+   "total": 52,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 24,
+    "liv": 13,
+    "dpwt": 2,
+    "lpga": 13
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "yards",
+   "total": 52,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 35,
+    "liv": 2,
+    "dpwt": 4,
+    "lpga": 11
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "fans",
+   "total": 51,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 19,
+    "liv": 24,
+    "dpwt": 2,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "saying",
+   "total": 51,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 24,
+    "liv": 20,
+    "dpwt": 3,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "round",
+   "total": 51,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 25,
+    "liv": 9,
+    "dpwt": 1,
+    "lpga": 16
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "couple",
+   "total": 50,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 25,
+    "liv": 19,
+    "dpwt": 0,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "love",
+   "total": 50,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 20,
+    "liv": 18,
+    "dpwt": 4,
+    "lpga": 8
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "rounds",
+   "total": 49,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 19,
+    "liv": 9,
+    "dpwt": 3,
+    "lpga": 18
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "doesn",
+   "total": 48,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 22,
+    "liv": 20,
+    "dpwt": 1,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "put",
+   "total": 48,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 17,
+    "liv": 19,
+    "dpwt": 4,
+    "lpga": 8
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "speed",
+   "total": 47,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 30,
+    "liv": 1,
+    "dpwt": 0,
+    "lpga": 16
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "day",
+   "total": 47,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 19,
+    "liv": 13,
+    "dpwt": 1,
+    "lpga": 14
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "thought",
+   "total": 47,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 16,
+    "liv": 28,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "seems",
+   "total": 47,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 12,
+    "liv": 20,
+    "dpwt": 3,
+    "lpga": 12
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "status",
+   "total": 47,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 29,
+    "liv": 11,
+    "dpwt": 6,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "championship",
+   "total": 46,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 25,
+    "liv": 10,
+    "dpwt": 8,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "distance",
+   "total": 45,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 29,
+    "liv": 0,
+    "dpwt": 2,
+    "lpga": 14
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "purses",
+   "total": 45,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 24,
+    "liv": 16,
+    "dpwt": 3,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "able",
+   "total": 45,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 24,
+    "liv": 13,
+    "dpwt": 4,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "care",
+   "total": 45,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 16,
+    "liv": 26,
+    "dpwt": 3,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "keep",
+   "total": 44,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 22,
+    "liv": 19,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "start",
+   "total": 44,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 17,
+    "liv": 19,
+    "dpwt": 3,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "saudi",
+   "total": 44,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 30,
+    "dpwt": 3,
+    "lpga": 1
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "part",
+   "total": 43,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 16,
+    "liv": 17,
+    "dpwt": 5,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "forced",
+   "total": 43,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 23,
+    "liv": 19,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "career",
+   "total": 43,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 20,
+    "liv": 10,
+    "dpwt": 4,
+    "lpga": 9
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "hate",
+   "total": 43,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 5,
+    "liv": 37,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "away",
+   "total": 42,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 17,
+    "liv": 15,
+    "dpwt": 5,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "likely",
+   "total": 42,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 14,
+    "liv": 18,
+    "dpwt": 6,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "competition",
+   "total": 42,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 21,
+    "liv": 19,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "product",
+   "total": 42,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 16,
+    "liv": 24,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "top players",
+   "total": 42,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 19,
+    "liv": 14,
+    "dpwt": 4,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "etc",
+   "total": 42,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 26,
+    "liv": 9,
+    "dpwt": 3,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "cup",
+   "total": 41,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 18,
+    "liv": 14,
+    "dpwt": 6,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "try",
+   "total": 41,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 21,
+    "liv": 10,
+    "dpwt": 2,
+    "lpga": 8
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "masters",
+   "total": 41,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 20,
+    "liv": 13,
+    "dpwt": 6,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "fuck",
+   "total": 41,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 15,
+    "liv": 21,
+    "dpwt": 2,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "sports",
+   "total": 41,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 15,
+    "liv": 19,
+    "dpwt": 2,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "paid",
+   "total": 41,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 12,
+    "liv": 27,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "find",
+   "total": 41,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 24,
+    "liv": 12,
+    "dpwt": 3,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "someone",
+   "total": 41,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 24,
+    "liv": 11,
+    "dpwt": 0,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "full",
+   "total": 40,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 21,
+    "liv": 10,
+    "dpwt": 7,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "done",
+   "total": 40,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 14,
+    "liv": 20,
+    "dpwt": 3,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "youtube",
+   "total": 40,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 17,
+    "liv": 20,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "become",
+   "total": 40,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 18,
+    "liv": 16,
+    "dpwt": 3,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "holes",
+   "total": 39,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 16,
+    "dpwt": 0,
+    "lpga": 9
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "might",
+   "total": 39,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 17,
+    "liv": 16,
+    "dpwt": 3,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "deal",
+   "total": 39,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 15,
+    "liv": 21,
+    "dpwt": 2,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "isn",
+   "total": 39,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 21,
+    "liv": 14,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "hard",
+   "total": 39,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 21,
+    "liv": 13,
+    "dpwt": 1,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "cut",
+   "total": 39,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 20,
+    "liv": 12,
+    "dpwt": 3,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "saudis",
+   "total": 39,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 22,
+    "dpwt": 2,
+    "lpga": 1
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "shots",
+   "total": 39,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 27,
+    "liv": 2,
+    "dpwt": 0,
+    "lpga": 10
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "biggest",
+   "total": 39,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 16,
+    "liv": 17,
+    "dpwt": 2,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "wants",
+   "total": 38,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 14,
+    "liv": 18,
+    "dpwt": 4,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "million",
+   "total": 38,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 12,
+    "liv": 23,
+    "dpwt": 3,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "fan",
+   "total": 38,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 16,
+    "liv": 17,
+    "dpwt": 0,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "high",
+   "total": 38,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 22,
+    "liv": 11,
+    "dpwt": 0,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "equity",
+   "total": 38,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 22,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "single",
+   "total": 38,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 17,
+    "liv": 11,
+    "dpwt": 1,
+    "lpga": 9
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "agree",
+   "total": 38,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 16,
+    "liv": 14,
+    "dpwt": 3,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "phil",
+   "total": 38,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 14,
+    "liv": 24,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "hole",
+   "total": 37,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 24,
+    "liv": 6,
+    "dpwt": 1,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "close",
+   "total": 37,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 15,
+    "liv": 9,
+    "dpwt": 2,
+    "lpga": 11
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "fun",
+   "total": 36,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 18,
+    "liv": 10,
+    "dpwt": 0,
+    "lpga": 8
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "bit",
+   "total": 36,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 18,
+    "liv": 7,
+    "dpwt": 4,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "greens",
+   "total": 36,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 23,
+    "liv": 4,
+    "dpwt": 1,
+    "lpga": 8
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "run",
+   "total": 36,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 23,
+    "liv": 10,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "competitive",
+   "total": 36,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 17,
+    "liv": 14,
+    "dpwt": 1,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "else",
+   "total": 36,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 17,
+    "liv": 14,
+    "dpwt": 2,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "may",
+   "total": 35,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 18,
+    "dpwt": 1,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "real",
+   "total": 35,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 17,
+    "liv": 16,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "koepka",
+   "total": 35,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 15,
+    "liv": 19,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "green",
+   "total": 35,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 29,
+    "liv": 4,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "place",
+   "total": 35,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 15,
+    "liv": 14,
+    "dpwt": 1,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "champions",
+   "total": 35,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 24,
+    "liv": 5,
+    "dpwt": 2,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "days",
+   "total": 35,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 17,
+    "liv": 9,
+    "dpwt": 2,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "business",
+   "total": 35,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 17,
+    "liv": 17,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "set",
+   "total": 35,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 19,
+    "liv": 10,
+    "dpwt": 0,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "unless",
+   "total": 35,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 17,
+    "liv": 7,
+    "dpwt": 2,
+    "lpga": 9
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "literally",
+   "total": 35,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 14,
+    "liv": 14,
+    "dpwt": 2,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "contract",
+   "total": 35,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 6,
+    "liv": 28,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "tee",
+   "total": 34,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 16,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 12
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "used",
+   "total": 34,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 14,
+    "liv": 13,
+    "dpwt": 3,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "number",
+   "total": 34,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 12,
+    "liv": 10,
+    "dpwt": 6,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "move",
+   "total": 34,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 15,
+    "liv": 18,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "wanted",
+   "total": 34,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 16,
+    "liv": 16,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "absolutely",
+   "total": 34,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 18,
+    "liv": 13,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "fact",
+   "total": 34,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 18,
+    "liv": 14,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "coverage",
+   "total": 34,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 10,
+    "dpwt": 1,
+    "lpga": 10
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "life",
+   "total": 33,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 20,
+    "liv": 6,
+    "dpwt": 2,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "use",
+   "total": 33,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 21,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "including",
+   "total": 33,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 14,
+    "liv": 11,
+    "dpwt": 5,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "almost",
+   "total": 33,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 17,
+    "liv": 12,
+    "dpwt": 3,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "change",
+   "total": 33,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 20,
+    "liv": 10,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "future",
+   "total": 33,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 13,
+    "dpwt": 1,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "given",
+   "total": 33,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 18,
+    "liv": 8,
+    "dpwt": 4,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "cards",
+   "total": 33,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 17,
+    "liv": 9,
+    "dpwt": 7,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "half",
+   "total": 33,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 13,
+    "dpwt": 6,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "difference",
+   "total": 33,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 24,
+    "liv": 5,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "college",
+   "total": 33,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 15,
+    "liv": 3,
+    "dpwt": 2,
+    "lpga": 13
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "par",
+   "total": 33,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 22,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "women",
+   "total": 33,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 6,
+    "liv": 0,
+    "dpwt": 0,
+    "lpga": 27
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "huge",
+   "total": 33,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 11,
+    "liv": 11,
+    "dpwt": 1,
+    "lpga": 10
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "plays",
+   "total": 32,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 12,
+    "liv": 10,
+    "dpwt": 2,
+    "lpga": 8
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "aren",
+   "total": 32,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 19,
+    "liv": 9,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "due",
+   "total": 32,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 12,
+    "dpwt": 0,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "understand",
+   "total": 32,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 13,
+    "dpwt": 1,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "putting",
+   "total": 32,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 25,
+    "liv": 2,
+    "dpwt": 2,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "compete",
+   "total": 32,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 19,
+    "liv": 11,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "rules",
+   "total": 32,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 23,
+    "liv": 6,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "started",
+   "total": 32,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 16,
+    "liv": 12,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "basically",
+   "total": 32,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 13,
+    "liv": 11,
+    "dpwt": 2,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "driving",
+   "total": 32,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 22,
+    "liv": 3,
+    "dpwt": 2,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "short",
+   "total": 31,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 15,
+    "liv": 8,
+    "dpwt": 3,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "chance",
+   "total": 31,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 12,
+    "liv": 11,
+    "dpwt": 3,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "bag",
+   "total": 31,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 11,
+    "liv": 19,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "points",
+   "total": 31,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 13,
+    "liv": 12,
+    "dpwt": 2,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "help",
+   "total": 31,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 12,
+    "liv": 11,
+    "dpwt": 1,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "male",
+   "total": 31,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 3,
+    "liv": 0,
+    "dpwt": 0,
+    "lpga": 28
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "past",
+   "total": 30,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 18,
+    "liv": 6,
+    "dpwt": 3,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "driver",
+   "total": 30,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 18,
+    "liv": 2,
+    "dpwt": 1,
+    "lpga": 9
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "early",
+   "total": 30,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 9,
+    "liv": 10,
+    "dpwt": 4,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "weeks",
+   "total": 30,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 11,
+    "liv": 15,
+    "dpwt": 2,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "regular",
+   "total": 30,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 20,
+    "liv": 2,
+    "dpwt": 3,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "smith",
+   "total": 30,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 13,
+    "dpwt": 3,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "opinion",
+   "total": 30,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 16,
+    "liv": 12,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "reed",
+   "total": 30,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 15,
+    "dpwt": 8,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "lost",
+   "total": 30,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 12,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "problem",
+   "total": 29,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 9,
+    "liv": 11,
+    "dpwt": 3,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "plus",
+   "total": 29,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 10,
+    "liv": 11,
+    "dpwt": 3,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "cash",
+   "total": 29,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 18,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "needs",
+   "total": 29,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 12,
+    "liv": 12,
+    "dpwt": 1,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "show",
+   "total": 29,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 12,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "hope",
+   "total": 29,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 11,
+    "dpwt": 1,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "sense",
+   "total": 29,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 16,
+    "liv": 9,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "story",
+   "total": 29,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 11,
+    "liv": 15,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "australia",
+   "total": 29,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 18,
+    "dpwt": 3,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "winning",
+   "total": 28,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 21,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "stop",
+   "total": 28,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 12,
+    "liv": 14,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "entire",
+   "total": 28,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 12,
+    "liv": 12,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "stuff",
+   "total": 28,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 12,
+    "dpwt": 1,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "swings",
+   "total": 28,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 11,
+    "liv": 0,
+    "dpwt": 1,
+    "lpga": 16
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "starts",
+   "total": 28,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 19,
+    "liv": 4,
+    "dpwt": 2,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "wouldn",
+   "total": 28,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 15,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "fine",
+   "total": 28,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 12,
+    "liv": 14,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "taking",
+   "total": 28,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 15,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "question",
+   "total": 28,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 12,
+    "liv": 9,
+    "dpwt": 1,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "face",
+   "total": 28,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 14,
+    "liv": 9,
+    "dpwt": 3,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "model",
+   "total": 28,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 15,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "leaving",
+   "total": 27,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 8,
+    "liv": 17,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "former",
+   "total": 27,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 14,
+    "liv": 1,
+    "dpwt": 1,
+    "lpga": 11
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "man",
+   "total": 27,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 12,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "interesting",
+   "total": 27,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 11,
+    "liv": 11,
+    "dpwt": 4,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "brooks",
+   "total": 27,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 13,
+    "liv": 12,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "ago",
+   "total": 27,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 11,
+    "liv": 10,
+    "dpwt": 3,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "ryder",
+   "total": 27,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 9,
+    "liv": 10,
+    "dpwt": 6,
+    "lpga": 2
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "exactly",
+   "total": 26,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 11,
+    "liv": 9,
+    "dpwt": 4,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "ones",
+   "total": 26,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 8,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "america",
+   "total": 26,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 15,
+    "liv": 6,
+    "dpwt": 5,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "happen",
+   "total": 26,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 11,
+    "liv": 10,
+    "dpwt": 2,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "changes",
+   "total": 26,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 18,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "free",
+   "total": 26,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 6,
+    "liv": 14,
+    "dpwt": 2,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "worse",
+   "total": 26,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 12,
+    "liv": 9,
+    "dpwt": 1,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "school",
+   "total": 26,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 8,
+    "dpwt": 3,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "names",
+   "total": 26,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 15,
+    "liv": 7,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "little",
+   "total": 26,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 9,
+    "liv": 9,
+    "dpwt": 3,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "talking",
+   "total": 26,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 14,
+    "dpwt": 2,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "handicap",
+   "total": 26,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 16,
+    "liv": 1,
+    "dpwt": 0,
+    "lpga": 9
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "allowed",
+   "total": 26,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 14,
+    "liv": 8,
+    "dpwt": 2,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "whatever",
+   "total": 26,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 19,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "tried",
+   "total": 26,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 17,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "continue",
+   "total": 25,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 13,
+    "liv": 11,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "wrong",
+   "total": 25,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 12,
+    "liv": 9,
+    "dpwt": 2,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "anymore",
+   "total": 25,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 15,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "coming",
+   "total": 25,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 11,
+    "liv": 11,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "putt",
+   "total": 25,
+   "tours_present": 1,
+   "by_tour": {
+    "pga": 24,
+    "liv": 1,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "strokes",
+   "total": 25,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 23,
+    "liv": 0,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "return",
+   "total": 25,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 12,
+    "liv": 11,
+    "dpwt": 2,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "happened",
+   "total": 25,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 9,
+    "dpwt": 0,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "contracts",
+   "total": 25,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 2,
+    "liv": 23,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "winner",
+   "total": 25,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 17,
+    "liv": 4,
+    "dpwt": 3,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "ryder cup",
+   "total": 25,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 9,
+    "liv": 9,
+    "dpwt": 5,
+    "lpga": 2
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "needed",
+   "total": 24,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 9,
+    "liv": 9,
+    "dpwt": 2,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "instead",
+   "total": 24,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 8,
+    "liv": 12,
+    "dpwt": 2,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "cam",
+   "total": 24,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 15,
+    "dpwt": 2,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "senior",
+   "total": 24,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 17,
+    "liv": 1,
+    "dpwt": 1,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "paying",
+   "total": 24,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 8,
+    "liv": 14,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "slow",
+   "total": 24,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 11,
+    "liv": 4,
+    "dpwt": 1,
+    "lpga": 8
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "men",
+   "total": 24,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 3,
+    "liv": 0,
+    "dpwt": 0,
+    "lpga": 21
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "rest",
+   "total": 24,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 10,
+    "liv": 10,
+    "dpwt": 2,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "feet",
+   "total": 24,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 21,
+    "liv": 2,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "wait",
+   "total": 24,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 5,
+    "liv": 13,
+    "dpwt": 3,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "beat",
+   "total": 24,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 2,
+    "dpwt": 1,
+    "lpga": 14
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "seen",
+   "total": 24,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 8,
+    "liv": 9,
+    "dpwt": 3,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "honestly",
+   "total": 24,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 12,
+    "liv": 8,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "seem",
+   "total": 24,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 8,
+    "liv": 8,
+    "dpwt": 3,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "members",
+   "total": 23,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 14,
+    "liv": 2,
+    "dpwt": 2,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "hand",
+   "total": 23,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 12,
+    "liv": 11,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "talent",
+   "total": 23,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 7,
+    "dpwt": 2,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "actual",
+   "total": 23,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 7,
+    "dpwt": 1,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "others",
+   "total": 23,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 9,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "matter",
+   "total": 23,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 11,
+    "liv": 9,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "near",
+   "total": 23,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 7,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "especially",
+   "total": 23,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 10,
+    "liv": 6,
+    "dpwt": 2,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "believe",
+   "total": 23,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 9,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "name",
+   "total": 23,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 5,
+    "liv": 9,
+    "dpwt": 4,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "dead",
+   "total": 23,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 3,
+    "liv": 19,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "case",
+   "total": 23,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 7,
+    "dpwt": 5,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "bigger",
+   "total": 23,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "schedule",
+   "total": 23,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 11,
+    "liv": 4,
+    "dpwt": 6,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "member",
+   "total": 23,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 12,
+    "liv": 5,
+    "dpwt": 2,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "pif",
+   "total": 23,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 4,
+    "liv": 17,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "guaranteed",
+   "total": 23,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 13,
+    "dpwt": 2,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "stayed",
+   "total": 22,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 11,
+    "liv": 11,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "numbers",
+   "total": 22,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 4,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "perfect",
+   "total": 22,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 4,
+    "dpwt": 0,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "format",
+   "total": 22,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 10,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "mini",
+   "total": 22,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 3,
+    "dpwt": 4,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "second",
+   "total": 22,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 12,
+    "liv": 5,
+    "dpwt": 2,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "easy",
+   "total": 22,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 10,
+    "liv": 8,
+    "dpwt": 2,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "broadcast",
+   "total": 22,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 10,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "usga",
+   "total": 22,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 13,
+    "liv": 1,
+    "dpwt": 1,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "stars",
+   "total": 22,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 6,
+    "liv": 12,
+    "dpwt": 2,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "earnings",
+   "total": 22,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 13,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "sponsors",
+   "total": 22,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 5,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "together",
+   "total": 22,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 10,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "iron",
+   "total": 21,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 16,
+    "liv": 0,
+    "dpwt": 0,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "field",
+   "total": 21,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 7,
+    "dpwt": 3,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "billion",
+   "total": 21,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 13,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "woods",
+   "total": 21,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 6,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "longer",
+   "total": 21,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 10,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "millions",
+   "total": 21,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 12,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "mostly",
+   "total": 21,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 8,
+    "liv": 9,
+    "dpwt": 2,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "drive",
+   "total": 21,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 11,
+    "liv": 3,
+    "dpwt": 1,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "miss",
+   "total": 21,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 13,
+    "liv": 8,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "local",
+   "total": 21,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 15,
+    "liv": 1,
+    "dpwt": 0,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "path",
+   "total": 21,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 10,
+    "liv": 7,
+    "dpwt": 2,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "current",
+   "total": 21,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 12,
+    "liv": 9,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "worth",
+   "total": 21,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 10,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "prize",
+   "total": 21,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 12,
+    "liv": 7,
+    "dpwt": 2,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "definitely",
+   "total": 21,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 7,
+    "dpwt": 1,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "tell",
+   "total": 21,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 8,
+    "liv": 7,
+    "dpwt": 4,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "fair",
+   "total": 21,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 6,
+    "dpwt": 4,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "massive",
+   "total": 21,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 10,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "cares",
+   "total": 21,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 6,
+    "liv": 14,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "enjoy",
+   "total": 21,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 9,
+    "liv": 6,
+    "dpwt": 1,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "cuts",
+   "total": 21,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 6,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "currently",
+   "total": 21,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 9,
+    "liv": 6,
+    "dpwt": 2,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "joining",
+   "total": 21,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 2,
+    "liv": 14,
+    "dpwt": 2,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "bankruptcy",
+   "total": 21,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 3,
+    "liv": 18,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "follow",
+   "total": 21,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 6,
+    "liv": 10,
+    "dpwt": 1,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "nelly",
+   "total": 21,
+   "tours_present": 1,
+   "by_tour": {
+    "pga": 1,
+    "liv": 0,
+    "dpwt": 0,
+    "lpga": 20
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "anyway",
+   "total": 20,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 5,
+    "liv": 11,
+    "dpwt": 2,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "yet",
+   "total": 20,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 5,
+    "dpwt": 0,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "crazy",
+   "total": 20,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 8,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "american",
+   "total": 20,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 10,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "scottie",
+   "total": 20,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 13,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "group",
+   "total": 20,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 2,
+    "dpwt": 1,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "guess",
+   "total": 20,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 9,
+    "liv": 7,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "certainly",
+   "total": 20,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 8,
+    "liv": 6,
+    "dpwt": 3,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "wasn",
+   "total": 20,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 8,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "carry",
+   "total": 20,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 11,
+    "liv": 1,
+    "dpwt": 1,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "told",
+   "total": 20,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 8,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "join",
+   "total": 20,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 6,
+    "liv": 12,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "competing",
+   "total": 20,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 7,
+    "dpwt": 3,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "overall",
+   "total": 20,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 11,
+    "liv": 5,
+    "dpwt": 3,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "compared",
+   "total": 20,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 8,
+    "liv": 11,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "offer",
+   "total": 20,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 6,
+    "liv": 12,
+    "dpwt": 2,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "earn",
+   "total": 20,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 8,
+    "liv": 7,
+    "dpwt": 3,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "hatton",
+   "total": 20,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 3,
+    "liv": 9,
+    "dpwt": 8,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "add",
+   "total": 19,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 9,
+    "liv": 5,
+    "dpwt": 3,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "obviously",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 8,
+    "dpwt": 2,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "head",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 4,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "majority",
+   "total": 19,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 8,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "losing",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 9,
+    "liv": 7,
+    "dpwt": 2,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "talk",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "months",
+   "total": 19,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 10,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "within",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 11,
+    "liv": 4,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "financial",
+   "total": 19,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 4,
+    "liv": 14,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "bring",
+   "total": 19,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 7,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "several",
+   "total": 19,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 11,
+    "liv": 2,
+    "dpwt": 2,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "side",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 9,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "everything",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 5,
+    "liv": 12,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "goes",
+   "total": 19,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 11,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "working",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 8,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "doubt",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 8,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "true",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "conditions",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 13,
+    "liv": 2,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "elite",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 12,
+    "liv": 4,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "must",
+   "total": 19,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 8,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "rule",
+   "total": 19,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 14,
+    "liv": 4,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "job",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 9,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "mph",
+   "total": 19,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 11,
+    "liv": 0,
+    "dpwt": 0,
+    "lpga": 8
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "gone",
+   "total": 19,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 6,
+    "liv": 12,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "amount",
+   "total": 19,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 6,
+    "liv": 12,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "approach",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "similar",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 9,
+    "liv": 3,
+    "dpwt": 1,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "low",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 14,
+    "liv": 2,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "difficult",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "amateurs",
+   "total": 19,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 8,
+    "liv": 1,
+    "dpwt": 0,
+    "lpga": 10
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "teams",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 4,
+    "liv": 13,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "example",
+   "total": 19,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 10,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "live",
+   "total": 18,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 7,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "zero",
+   "total": 18,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 8,
+    "liv": 8,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "rather",
+   "total": 18,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 6,
+    "dpwt": 0,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "hitting",
+   "total": 18,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 12,
+    "liv": 1,
+    "dpwt": 0,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "based",
+   "total": 18,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "mind",
+   "total": 18,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 8,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "private",
+   "total": 18,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "issue",
+   "total": 18,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "extra",
+   "total": 18,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 5,
+    "liv": 6,
+    "dpwt": 4,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "break",
+   "total": 18,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "total",
+   "total": 18,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 4,
+    "dpwt": 1,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "allow",
+   "total": 18,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 5,
+    "dpwt": 2,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "called",
+   "total": 18,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 6,
+    "dpwt": 4,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "bunch",
+   "total": 18,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 8,
+    "liv": 8,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "ask",
+   "total": 18,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 11,
+    "liv": 5,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "signed",
+   "total": 18,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 3,
+    "liv": 13,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "higher",
+   "total": 18,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 1,
+    "dpwt": 1,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "cam smith",
+   "total": 18,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 6,
+    "liv": 10,
+    "dpwt": 2,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "spent",
+   "total": 18,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 7,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "fucking",
+   "total": 18,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 11,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "data",
+   "total": 17,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 9,
+    "liv": 3,
+    "dpwt": 0,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "irons",
+   "total": 17,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 1,
+    "dpwt": 0,
+    "lpga": 7
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "using",
+   "total": 17,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 8,
+    "liv": 5,
+    "dpwt": 2,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "lower",
+   "total": 17,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 13,
+    "liv": 1,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "grow",
+   "total": 17,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 5,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "except",
+   "total": 17,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 8,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "funding",
+   "total": 17,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 4,
+    "liv": 10,
+    "dpwt": 3,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "asian",
+   "total": 17,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 5,
+    "liv": 4,
+    "dpwt": 6,
+    "lpga": 2
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "global",
+   "total": 17,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 5,
+    "liv": 9,
+    "dpwt": 2,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "opportunity",
+   "total": 17,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 9,
+    "liv": 6,
+    "dpwt": 2,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "none",
+   "total": 17,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 7,
+    "dpwt": 2,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "remember",
+   "total": 17,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 9,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "answer",
+   "total": 17,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "tier",
+   "total": 17,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 6,
+    "dpwt": 3,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "support",
+   "total": 17,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 8,
+    "liv": 8,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "hundreds",
+   "total": 17,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 9,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "dude",
+   "total": 17,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "prize money",
+   "total": 17,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 6,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "weekend",
+   "total": 17,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 5,
+    "liv": 2,
+    "dpwt": 4,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "liv's",
+   "total": 17,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 3,
+    "liv": 14,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "signature",
+   "total": 17,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 7,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "kft",
+   "total": 17,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 13,
+    "liv": 3,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "issues",
+   "total": 17,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 8,
+    "liv": 5,
+    "dpwt": 2,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "missed",
+   "total": 17,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 6,
+    "liv": 8,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "cool",
+   "total": 17,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 3,
+    "dpwt": 1,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "investors",
+   "total": 17,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 4,
+    "liv": 13,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "experience",
+   "total": 17,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 11,
+    "liv": 3,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "post",
+   "total": 17,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 1,
+    "liv": 12,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "fairway",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 0,
+    "dpwt": 1,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "imagine",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 5,
+    "liv": 8,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "lose",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 4,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "reasons",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 5,
+    "liv": 9,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "terms",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 8,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "home",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 4,
+    "liv": 8,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "stay",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 6,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "averages",
+   "total": 16,
+   "tours_present": 1,
+   "by_tour": {
+    "pga": 15,
+    "liv": 0,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "walking",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 4,
+    "dpwt": 0,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "leverage",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "nfl",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 11,
+    "liv": 4,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "personally",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 6,
+    "liv": 9,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "gives",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 6,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "faster",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 0,
+    "dpwt": 0,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "star",
+   "total": 16,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 5,
+    "liv": 6,
+    "dpwt": 2,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "happy",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 8,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "tiger woods",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 12,
+    "liv": 3,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "possible",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 6,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "relevant",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 5,
+    "liv": 11,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "situation",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 7,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "idea",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 6,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "country",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 6,
+    "dpwt": 2,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "consistently",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 2,
+    "dpwt": 1,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "driving distance",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 11,
+    "liv": 0,
+    "dpwt": 1,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "watched",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 3,
+    "liv": 10,
+    "dpwt": 2,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "multiple",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 1,
+    "dpwt": 0,
+    "lpga": 6
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "ridiculous",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 8,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "meant",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 5,
+    "liv": 9,
+    "dpwt": 2,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "weird",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 4,
+    "liv": 10,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "earned",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "travel",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 7,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "south",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 3,
+    "liv": 11,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "ability",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 5,
+    "dpwt": 2,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "dechambeau",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 2,
+    "liv": 14,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "deals",
+   "total": 16,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 6,
+    "liv": 9,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "quite",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 5,
+    "liv": 6,
+    "dpwt": 1,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "augusta",
+   "total": 16,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 9,
+    "liv": 3,
+    "dpwt": 2,
+    "lpga": 2
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "insurance",
+   "total": 16,
+   "tours_present": 1,
+   "by_tour": {
+    "pga": 15,
+    "liv": 1,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "farmers",
+   "total": 16,
+   "tours_present": 1,
+   "by_tour": {
+    "pga": 15,
+    "liv": 1,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "international",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 1,
+    "liv": 9,
+    "dpwt": 2,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "asia",
+   "total": 16,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 5,
+    "liv": 6,
+    "dpwt": 4,
+    "lpga": 1
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "saw",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 5,
+    "dpwt": 2,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "however",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 6,
+    "liv": 5,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "ratings",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 7,
+    "liv": 6,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "large",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 8,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "easily",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 8,
+    "liv": 6,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "easier",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 10,
+    "liv": 2,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "value",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 9,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "count",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 9,
+    "liv": 1,
+    "dpwt": 3,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "serious",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "usually",
+   "total": 15,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 7,
+    "liv": 2,
+    "dpwt": 2,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "heard",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 6,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "distances",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 0,
+    "dpwt": 1,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "giving",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 5,
+    "liv": 9,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "significantly",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 10,
+    "liv": 4,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "sport",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 3,
+    "liv": 11,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "check",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 6,
+    "liv": 5,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "players play",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 8,
+    "liv": 5,
+    "dpwt": 1,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "signature events",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 8,
+    "liv": 6,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "clubs",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 11,
+    "liv": 0,
+    "dpwt": 0,
+    "lpga": 4
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "completely",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 5,
+    "liv": 9,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "regardless",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 4,
+    "liv": 7,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "clearly",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 5,
+    "liv": 6,
+    "dpwt": 1,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "solid",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 6,
+    "liv": 6,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "hold",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 4,
+    "dpwt": 1,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "soon",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 6,
+    "liv": 7,
+    "dpwt": 0,
+    "lpga": 2
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "leave",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 7,
+    "liv": 7,
+    "dpwt": 1,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "investment",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 6,
+    "liv": 9,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "whether",
+   "total": 15,
+   "tours_present": 2,
+   "by_tour": {
+    "pga": 8,
+    "liv": 6,
+    "dpwt": 0,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "asking",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 5,
+    "liv": 5,
+    "dpwt": 0,
+    "lpga": 5
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "farmers insurance",
+   "total": 15,
+   "tours_present": 1,
+   "by_tour": {
+    "pga": 14,
+    "liv": 1,
+    "dpwt": 0,
+    "lpga": 0
+   },
+   "proper_noun": true
+  },
+  {
+   "term": "hell",
+   "total": 15,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 6,
+    "liv": 4,
+    "dpwt": 2,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "qualify",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 8,
+    "liv": 3,
+    "dpwt": 3,
+    "lpga": 1
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "comments",
+   "total": 15,
+   "tours_present": 4,
+   "by_tour": {
+    "pga": 4,
+    "liv": 6,
+    "dpwt": 2,
+    "lpga": 3
+   },
+   "proper_noun": false
+  },
+  {
+   "term": "dumb",
+   "total": 15,
+   "tours_present": 3,
+   "by_tour": {
+    "pga": 3,
+    "liv": 9,
+    "dpwt": 0,
+    "lpga": 3
+   },
+   "proper_noun": false
+  }
+ ]
+}

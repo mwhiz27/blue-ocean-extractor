@@ -1,0 +1,40 @@
+{
+ "fetched": "2026-12-05",
+ "window": [
+  "2025-12-01",
+  "2026-12-01"
+ ],
+ "tours": {
+  "pga": {
+   "app": 489689106,
+   "reddit": [
+    "PGA Tour"
+   ]
+  },
+  "liv": {
+   "app": null,
+   "reddit": [
+    "LIV"
+   ]
+  },
+  "dpwt": {
+   "app": 573521629,
+   "reddit": [
+    "DP World",
+    "European Tour"
+   ]
+  },
+  "lpga": {
+   "app": 444278124,
+   "reddit": [
+    "LPGA"
+   ]
+  },
+  "tgl": {
+   "app": 6737986795,
+   "reddit": [
+    "TGL"
+   ]
+  }
+ }
+}

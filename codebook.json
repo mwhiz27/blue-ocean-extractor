@@ -1,0 +1,433 @@
+{
+ "how_built": "Step 1 (analyze.py terms) ranks every word and two-word phrase that appears in at least 15 tour-assigned r/golf sentences. Proper nouns (player names) are separated automatically by casing. Content terms that describe something a fan experiences or judges were grouped into the attributes below; 'discovered_terms' lists the step-1 terms (with their sentence counts) that each attribute was built from. Patterns are matched only after tour names are masked, so 'DP World' cannot count as 'world'. Inclusion rule: keep an attribute only if it has >= 100 coded Reddit sentences and is mentioned (>= 3 times) for >= 3 of the 4 tours. Keywords are blanked before sentiment scoring so naming an attribute ('best players', 'prize money') cannot score it; the exception is attributes whose keywords are themselves judgements (entertainment: boring/fun; pace: slow), flagged evaluative_keywords.",
+ "params": {
+  "polarity_threshold": 0.05,
+  "prior_weight": 10,
+  "commoditized_range": 0.5,
+  "gap_ceiling": 3.0,
+  "low_evidence_n": 10,
+  "min_mentions": 100,
+  "min_tours": 3
+ },
+ "attributes": [
+  {
+   "key": "pay",
+   "name": "Player pay & money",
+   "discovered_terms": [
+    "money (381)",
+    "pay (78)",
+    "paid (73)",
+    "prize money (21)",
+    "purses (45)",
+    "guaranteed (28)",
+    "contracts (35)",
+    "equity (49)",
+    "earnings (29)",
+    "millions (29)"
+   ],
+   "patterns": [
+    "prize money",
+    "purse",
+    "guarantee",
+    "contract",
+    "paid",
+    "pay\\b",
+    "pays",
+    "paying",
+    "payday",
+    "payout",
+    "salar",
+    "equity",
+    "earnings",
+    "money",
+    "millions",
+    "cash"
+   ]
+  },
+  {
+   "key": "stars",
+   "name": "Star power & field strength",
+   "discovered_terms": [
+    "top players (48)",
+    "elite (38)",
+    "talent (30)",
+    "stars (25)",
+    "names (36)",
+    "field (49)"
+   ],
+   "patterns": [
+    "top players",
+    "best players",
+    "best golfers",
+    "stars?\\b",
+    "talent",
+    "names\\b",
+    "elite",
+    "strength of field",
+    "field strength",
+    "strong field",
+    "weak field",
+    "superstar"
+   ]
+  },
+  {
+   "key": "pathway",
+   "name": "Rankings, status & pathways",
+   "discovered_terms": [
+    "status (66)",
+    "card (88)",
+    "points (48)",
+    "qualify (20)",
+    "exemptions (22)",
+    "Korn Ferry (72, name)"
+   ],
+   "patterns": [
+    "owgr",
+    "world ranking",
+    "ranking points",
+    "points\\b",
+    "exempt",
+    "status",
+    "tour card",
+    "card\\b",
+    "cards\\b",
+    "qualif",
+    "q-?school",
+    "pathway",
+    "relegat",
+    "promot",
+    "korn ferry",
+    "membership"
+   ]
+  },
+  {
+   "key": "prestige",
+   "name": "Majors, history & prestige",
+   "discovered_terms": [
+    "majors (149)",
+    "major (98)",
+    "masters (58)",
+    "history (22)",
+    "Ryder Cup (39, name)",
+    "relevant (23)",
+    "legacy"
+   ],
+   "patterns": [
+    "majors?\\b",
+    "masters",
+    "ryder cup",
+    "olympic",
+    "legacy",
+    "history",
+    "historic",
+    "tradition",
+    "prestig",
+    "legit",
+    "credib",
+    "relevan"
+   ]
+  },
+  {
+   "key": "format",
+   "name": "Event format & schedule",
+   "discovered_terms": [
+    "events (329)",
+    "event (269)",
+    "tournament(s) (243)",
+    "signature events (19)",
+    "schedule (30)",
+    "format (28)",
+    "cut (69)",
+    "holes (70)",
+    "full field"
+   ],
+   "patterns": [
+    "format",
+    "full field",
+    "limited field",
+    "no cut",
+    "no-cut",
+    "the cut",
+    "cut line",
+    "54 holes",
+    "54-hole",
+    "72 holes",
+    "72-hole",
+    "shotgun",
+    "signature event",
+    "schedule",
+    "season\\b",
+    "events?\\b",
+    "tournaments?\\b"
+   ]
+  },
+  {
+   "key": "team",
+   "name": "Team concept",
+   "discovered_terms": [
+    "team (86)",
+    "league (84)",
+    "teams (22)"
+   ],
+   "patterns": [
+    "teams?\\b",
+    "team-",
+    "league",
+    "franchise",
+    "captain"
+   ]
+  },
+  {
+   "key": "coverage",
+   "name": "TV & streaming coverage",
+   "discovered_terms": [
+    "watch (151)",
+    "watching (97)",
+    "youtube (61)",
+    "coverage (36)",
+    "broadcast (28)",
+    "ratings (23)",
+    "watched (28)",
+    "live (29)"
+   ],
+   "patterns": [
+    "watch",
+    "broadcast",
+    "coverage",
+    "tv\\b",
+    "television",
+    "stream",
+    "youtube",
+    "espn",
+    "cbs",
+    "nbc",
+    "fox\\b",
+    "golf channel",
+    "viewer",
+    "viewership",
+    "ratings",
+    "commentar",
+    "announcer",
+    "commercial",
+    "ads\\b",
+    "camera"
+   ]
+  },
+  {
+   "key": "entertain",
+   "name": "Entertainment & excitement",
+   "discovered_terms": [
+    "fun (70)",
+    "interesting (46)",
+    "boring",
+    "drama (20)",
+    "crazy (37)",
+    "cool (30)",
+    "product (50)"
+   ],
+   "patterns": [
+    "boring",
+    "bored",
+    "entertain",
+    "exciting",
+    "excite",
+    "fun\\b",
+    "drama",
+    "gimmick",
+    "hype",
+    "dull",
+    "thrill",
+    "compelling",
+    "interesting",
+    "product"
+   ],
+   "evaluative_keywords": true
+  },
+  {
+   "key": "live",
+   "name": "Venues & live-event atmosphere",
+   "discovered_terms": [
+    "course (291)",
+    "courses (154)",
+    "fans (69)",
+    "crowd(s)",
+    "atmosphere",
+    "tickets"
+   ],
+   "patterns": [
+    "course",
+    "venue",
+    "stadium",
+    "crowd",
+    "atmosphere",
+    "tickets?\\b",
+    "attend",
+    "galler",
+    "on-site",
+    "in person",
+    "music"
+   ]
+  },
+  {
+   "key": "ownership",
+   "name": "Ownership, ethics & the merger",
+   "discovered_terms": [
+    "Saudi (59, name)",
+    "Saudis (44, name)",
+    "pif (30)",
+    "investment (21)",
+    "investors (19)",
+    "business (48)"
+   ],
+   "patterns": [
+    "saudi",
+    "pif\\b",
+    "sportswash",
+    "human rights",
+    "blood money",
+    "investor",
+    "investment",
+    "ownership",
+    "owners?\\b",
+    "merger",
+    "merge",
+    "framework",
+    "sswg",
+    "strategic sports",
+    "the deal\\b"
+   ]
+  },
+  {
+   "key": "global",
+   "name": "Global reach & travel",
+   "discovered_terms": [
+    "global (19)",
+    "travel (22)",
+    "country (33)",
+    "Asia/Asian (37, name)",
+    "Australia(n) (49, name)",
+    "Europe (17, name)",
+    "international"
+   ],
+   "patterns": [
+    "global",
+    "international",
+    "travel",
+    "abroad",
+    "overseas",
+    "asia",
+    "australia",
+    "europe\\b",
+    "countr",
+    "worldwide",
+    "middle east",
+    "japan",
+    "korea",
+    "mexico",
+    "spain"
+   ]
+  },
+  {
+   "key": "pace",
+   "name": "Pace of play",
+   "discovered_terms": [
+    "slow (39)",
+    "pace (19)",
+    "hours (19)",
+    "long (117)"
+   ],
+   "patterns": [
+    "slow play",
+    "slow players?",
+    "slow round",
+    "slow paced",
+    "(is|are|so|too|incredibly|really|brutally|going) slow\\b",
+    "pace of play",
+    "shot clock",
+    "takes forever",
+    "[0-9.]+[- /]*hours? rounds?",
+    "hour rounds?",
+    "how long everything takes",
+    "excessive average stroke time"
+   ],
+   "evaluative_keywords": true
+  },
+  {
+   "key": "tech",
+   "name": "Innovation & technology",
+   "discovered_terms": [
+    "sim (23)",
+    "data (30)",
+    "technology",
+    "innovation",
+    "app"
+   ],
+   "patterns": [
+    "simulator league",
+    "\\bsim (golf|league|format)",
+    "screen",
+    "tech\\b",
+    "technology",
+    "innovat",
+    "virtual",
+    "app\\b",
+    "apps\\b",
+    "shot ?tracker",
+    "shotlink",
+    "tourcast",
+    "modern",
+    "fresh",
+    "data\\b",
+    "stats\\b"
+   ]
+  },
+  {
+   "key": "access",
+   "name": "Price & access to watch",
+   "discovered_terms": [
+    "free (43)",
+    "cost",
+    "price",
+    "subscription",
+    "public (22)",
+    "access (19)"
+   ],
+   "patterns": [
+    "ticket price",
+    "tickets? (are|were|cost)",
+    "expensive (to|tickets)",
+    "cost to (attend|watch|go)",
+    "afford(able)? (tickets|to (attend|watch|go))",
+    "subscri",
+    "paywall",
+    "espn\\+",
+    "peacock",
+    "free to (watch|attend|stream)",
+    "for free",
+    "access",
+    "streaming service",
+    "blackout",
+    "pay to watch",
+    "general admission"
+   ]
+  },
+  {
+   "key": "women",
+   "name": "Women's game",
+   "discovered_terms": [
+    "women (48)",
+    "female",
+    "ladies",
+    "Nelly (28, name)"
+   ],
+   "patterns": [
+    "women",
+    "female",
+    "ladies",
+    "equal pay",
+    "gender",
+    "girls"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blue Ocean Attribute Extractor · Pro golf tours</title>
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f7f7f5; --surface-1:#ffffff; --border:#e3e3df; --grid:#ececea;
+  --text-primary:#191919; --text-secondary:#5e5e5e; --text-tertiary:#8a8a8a;
+  --accent:#1b64be;
+  --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --s5:#ee7fac;
+  --pos:#2370cd; --neg:#d23c3d; --neu:#9a9a9a;
+  --gap-bg:#fdecec; --com-bg:#eef3fb;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme: dark;
+    --bg:#121212; --surface-1:#191919; --border:#2e2e2e; --grid:#262626;
+    --text-primary:#efefef; --text-secondary:#a8a8a8; --text-tertiary:#7a7a7a;
+    --accent:#6aabf1;
+    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b;
+    --pos:#519ced; --neg:#eb6263; --neu:#777;
+    --gap-bg:#3a1f1f; --com-bg:#1c2635;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text-primary);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:28px 22px 80px}
+h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+h2{font-size:19px;margin:36px 0 10px}
+h3{font-size:15px;margin:18px 0 6px}
+p{margin:6px 0 10px}
+.sub{color:var(--text-secondary);max-width:860px}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin:12px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.stat span{color:var(--text-secondary);font-size:13px}
+.controls{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;font-size:13.5px}
+.controls label{display:flex;gap:6px;align-items:center;color:var(--text-secondary)}
+.controls input[type=range]{width:110px}
+.controls output{color:var(--text-primary);font-variant-numeric:tabular-nums;min-width:28px}
+select,button{font:inherit;font-size:13.5px;padding:4px 8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-1);color:var(--text-primary)}
+button{cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px;margin:6px 0 0}
+.legend label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.sw{display:inline-block;width:16px;height:3px;border-radius:2px}
+.chartwrap{position:relative}
+svg text{fill:var(--text-secondary);font-size:12px}
+.tip{position:absolute;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12.5px;box-shadow:0 4px 14px rgba(0,0,0,.12);max-width:300px;display:none;z-index:5}
+.tip b{color:var(--text-primary)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th{color:var(--text-secondary);font-weight:600;font-size:12.5px}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+td.cell{cursor:pointer;text-align:right;font-variant-numeric:tabular-nums}
+td.cell:hover{outline:2px solid var(--accent);outline-offset:-2px}
+td.cell.sel{background:var(--com-bg)}
+td.cell small{display:block;color:var(--text-tertiary);font-size:11px}
+.low{color:var(--text-tertiary)}
+.tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:10px;border:1px solid var(--border);color:var(--text-secondary);margin:1px 2px 1px 0}
+.tag.gap{background:var(--gap-bg);border-color:transparent;color:var(--text-primary)}
+.tag.com{background:var(--com-bg);border-color:transparent;color:var(--text-primary)}
+.open-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:760px){.open-grid{grid-template-columns:1fr}}
+.open-grid .card h3{margin-top:0}
+.quote{border-left:3px solid var(--border);padding:4px 10px;margin:8px 0;font-size:13.5px}
+.quote.p{border-color:var(--pos)} .quote.n{border-color:var(--neg)} .quote.z{border-color:var(--neu)}
+.quote .m{color:var(--text-tertiary);font-size:12px}
+a{color:var(--accent)}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px}
+details summary{cursor:pointer;font-weight:600;margin:6px 0}
+.scroll{max-height:460px;overflow:auto}
+.note{font-size:13px;color:var(--text-secondary)}
+.formula{font-family:ui-monospace,Menlo,monospace;background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:10px 12px;font-size:13px;overflow-x:auto}
+.rec{border-left:4px solid var(--accent)}
+nav.toc{font-size:13px;color:var(--text-secondary);margin-top:8px}
+nav.toc a{margin-right:12px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Blue Ocean Attribute Extractor</h1>
+  <p class="sub">A Strategy Canvas for four professional golf tours (<b>PGA TOUR</b>, LIV Golf, DP World Tour, LPGA) built from what fans actually write. The attributes are extracted from the text, and each score is arithmetic over sentence-level sentiment. Click any score to read the quotes behind it.</p>
+  <nav class="toc"><a href="#canvas">Canvas</a><a href="#openings">Openings</a><a href="#table">Score table</a><a href="#attributes">Attributes &amp; data</a><a href="#terms">Step 1: discovered terms</a><a href="#appstore">App Store check</a><a href="#method">Method &amp; limits</a></nav>
+  <div class="stats" id="stats"></div>
+</header>
+
+<section id="canvas">
+  <h2>Strategy Canvas</h2>
+  <div class="card">
+    <div class="controls">
+      <label>Y-axis <select id="mode"><option value="score">Sentiment score (1–5)</option><option value="sov">Share of voice (% of a tour's sentences)</option></select></label>
+      <label>Order <select id="order"><option value="mean">by average score</option><option value="codebook">codebook order</option></select></label>
+      <label title="Pseudo-mentions pulling thin cells toward the attribute's pooled average">Shrinkage m <input id="m" type="range" min="0" max="40" step="1"><output id="mo"></output></label>
+      <label title="VADER compound magnitude needed to count as positive/negative">Polarity cut ± <input id="thr" type="range" min="0.05" max="0.5" step="0.05"><output id="thro"></output></label>
+      <label><input type="checkbox" id="all"> include attributes that fail the inclusion test</label>
+      <button id="reset">Reset defaults</button>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="chartwrap"><svg id="chart" role="img" aria-label="Strategy canvas line chart"></svg><div class="tip" id="tip"></div></div>
+    <p class="note">Hollow points have fewer than <span class="lowN"></span> mentions (low evidence). Their scores are mostly the shrinkage prior, so read them as "not enough data", not as a position. Score 3.0 = as many negative as positive mentions.</p>
+  </div>
+</section>
+
+<section id="openings">
+  <h2>Openings</h2>
+  <div class="open-grid">
+    <div class="card"><h3>Commoditized: everyone scores about the same</h3><div id="com"></div></div>
+    <div class="card"><h3>Gap: nobody scores well</h3><div id="gap"></div></div>
+  </div>
+  <div class="card"><h3>Where PGA TOUR stands</h3><div id="pgapos"></div></div>
+  <div class="card rec"><h3>Recommendation for PGA TOUR (at default settings)</h3><div id="rec"><p><b>Create: be the tour fans trust with the money.</b> The canvas's only robust gap is <i>Ownership, ethics &amp; the merger</i>. It is labelled a gap under all 20 settings, and no tour gets more positive than negative talk on it (PGA TOUR 2.66, LIV 2.77). Fans are not only hostile to the Saudi PIF. The same threads turn on PGA TOUR's own private-equity investors and its shift to a for-profit model. With LIV visibly failing, the open question for fans is no longer “PGA or LIV” but “is anyone in charge of this sport for the fans?” PGA TOUR can occupy that space alone. It should publish where PGA TOUR Enterprises' investor money goes (purses vs. the fan product), settle and explain the PIF question once, and give fans and rank-and-file players a visible stake. The equity programme is one of the few positive ownership mentions.</p>
+<p><b>Reduce: the purse arms race as a weapon.</b> <i>Player pay &amp; money</i> is the most-discussed attribute for both PGA TOUR (218 sentences) and LIV (330). Yet LIV, which competed hardest on pay, scores 2.96 against PGA TOUR's 3.50, and below the neutral line. Money buys attention, not affection, so matching bigger guarantees would spend on an attribute that fans resent.</p>
+<p><b>Hold at parity, don't over-invest:</b> <i>Event format</i> and <i>Venues &amp; atmosphere</i> are commoditized in all 20 settings, and <i>Team concept</i>, <i>Prestige</i> and <i>Global reach</i> in 15 of 20. Fans don't tell the tours apart on these, so redesigning formats or adding team events (LIV's bet) is unlikely to differentiate.</p>
+<p><b>Watch list: pace of play.</b> Every tour scores between 1.9 and 2.2, but there are only 20 clean mentions, below the 100-mention bar. It points the same way as the gap but isn't proven. Collect more data (for example from broadcast-review threads) before betting on it.</p></div></div>
+</section>
+
+<section id="table">
+  <h2>Score table</h2>
+  <p class="note">Each cell: score (1–5) and <i>n</i> = sentences mentioning the attribute for that tour (positive / negative). Click a cell for the evidence.</p>
+  <div class="card scroll" style="max-height:none"><table id="scores"></table></div>
+  <div class="card" id="evidence"><p class="note">Click a score above to see the customer sentences behind it.</p></div>
+</section>
+
+<section id="attributes">
+  <h2>Attributes &amp; the data behind each</h2>
+  <p class="sub" id="howbuilt"></p>
+  <div class="card scroll" style="max-height:none"><table id="attrs"></table></div>
+</section>
+
+<section id="terms">
+  <h2>Step 1: what fans talk about (discovered terms)</h2>
+  <p class="sub">Every word and two-word phrase that appears in ≥15 tour-assigned r/golf sentences, ranked by sentence count. Stop-words and tour names are removed. Terms capitalised mid-sentence ≥3× as often as not are set aside as names. The right-hand column shows which attribute (if any) a term feeds. Unmapped terms are mostly about playing golf yourself (swing, ball, handicap), not about the tours as products.</p>
+  <div class="card">
+    <div class="controls"><label>Show <select id="tfilter"><option value="all">all terms</option><option value="mapped">mapped to an attribute</option><option value="unmapped">unmapped</option></select></label><span class="note" id="tcover"></span></div>
+    <div class="scroll"><table id="termtbl"></table></div>
+    <details><summary>Set aside as names (players, places, events)</summary><p class="note" id="names"></p></details>
+  </div>
+</section>
+
+<section id="appstore">
+  <h2>App Store check (not on the canvas)</h2>
+  <div class="card">
+    <p class="sub">The App Store reviews for each tour's official app were pulled too. They are kept off the canvas for three reasons. LIV has no app in the US store. And written reviews skew to 1-star complaints compared with the apps' overall ratings. They are used only as a cross-check on the <i>Innovation &amp; technology</i> and <i>TV &amp; streaming</i> attributes.</p>
+    <table id="apptbl"></table>
+    <div id="appquotes"></div>
+  </div>
+</section>
+
+<section id="method">
+  <h2>Method &amp; limits</h2>
+  <div class="card">
+    <h3>1. Data</h3>
+    <p id="m-data"></p>
+    <h3>2. Assigning a sentence to a tour</h3>
+    <p>A sentence belongs to a tour if it names it (aliases such as “PGAT”, “DPWT” and “European Tour” count). Brand uses (“PGA Tour Superstore”, “PGA Tour 2K”, PGA Tour-branded apparel) and the PGA of America don't count. A sentence that names no tour inherits one only from the sentence immediately before it, and only if that sentence named exactly one tour (“LIV is X. They also Y.”). An earlier version let every sentence in a single-tour comment inherit the tour. Reading the quotes showed this pulled in commenters' own golf (“my foursome is slow”), so it was tightened. Lines quoting another commenter (starting with “&gt;”) are removed, so nobody's words are counted twice.</p>
+    <h3>3. Extracting attributes</h3>
+    <p>Step 1 ranks the vocabulary (section above). Terms describing something a fan experiences or judges are grouped into attributes in <code>codebook.json</code>, and each attribute lists the discovered terms it came from. Grouping synonyms is the one human step, and it is published in full so anyone can disagree with a specific line. An attribute reaches the canvas only if the data supports it: ≥<span class="minM"></span> coded sentences and ≥3 mentions for at least <span class="minT"></span> of the 4 tours.</p>
+    <h3>4. Sentiment of each mention</h3>
+    <p>Each mention gets a sentiment value from VADER (Hutto &amp; Gilbert, 2014), a published lexicon of 7,500 words rated −4…+4 by human raters, with its rules for negation (“not good”), intensifiers (“very”) and “but” clauses. Only the clause that contains the attribute keyword is scored. The keyword itself is blanked first, so naming an attribute (“best players”, “prize money”) cannot score it. The exception is Entertainment and Pace, whose keywords (boring, slow) <i>are</i> the judgement. Golf words that describe play rather than opinion are set to 0: <span class="mono" id="neutral"></span>. Fan words missing from VADER are added: <span class="mono" id="added"></span>.</p>
+    <h3>5. Score</h3>
+    <div class="formula">pos, neg = mentions with VADER ≥ +cut / ≤ −cut&nbsp;&nbsp;(neutral mentions count toward n, not the score)<br>
+p₀ = pooled positive share for the attribute across all four tours<br>
+score = 1 + 4 × (pos + m·p₀) / (pos + neg + m)&nbsp;&nbsp;&nbsp;&nbsp;defaults: cut = <span id="f-thr"></span>, m = <span id="f-m"></span></div>
+    <p>The positive share maps 0% → 1 and 100% → 5, so 3.0 means as many negative as positive mentions. The shrinkage term adds <i>m</i> imaginary mentions at the attribute's industry-wide share. A tour with 4 mentions can't hit 5.0 on luck, while one with 400 mentions barely moves. Share of voice = mentions ÷ all of that tour's assigned sentences, and it measures salience rather than favourability.</p>
+    <h3>6. Openings</h3>
+    <p><b>Commoditized</b> = among tours with ≥<span class="lowN"></span> mentions, the best and worst scores are (a) within <span id="f-com"></span> points, which is one-eighth of the 4-point scale and works as a materiality line, <i>and</i> (b) not statistically different. For (b), each cell's standard error is 4·√(p(1−p)/(pos+neg+m)), and z = spread ÷ √(SE<sub>best</sub>² + SE<sub>worst</sub>²) must be below 1.645 (90%, two-sided). Size alone would call noise a tie, and significance alone would call any thin data a tie, so both are required. <b>Gap</b> (takes precedence over commoditized) = no tour with ≥<span class="lowN"></span> mentions scores above <span id="f-gap"></span>, so even the best-rated tour draws at least as much negative as positive talk.</p>
+    <h3>Do the openings survive different settings?</h3>
+    <p class="note">The same rules re-run over a grid of <span id="sens-n"></span> settings: polarity cut 0.05 / 0.1 / 0.2 / 0.3 × shrinkage m 0 / 5 / 10 / 20 / 30. Each count is how many of those settings label the attribute that way.</p>
+    <table id="senstbl" style="max-width:560px"></table>
+    <h3>7. How accurate is the sentiment? (hand-checked sample)</h3>
+    <p id="val-summary"></p>
+    <table id="valtbl" style="max-width:420px"></table>
+    <details><summary>See all 60 checked sentences</summary><div class="scroll"><table id="valrows"></table></div></details>
+    <h3>8. Limits, plainly</h3>
+    <ul>
+      <li><b>Sentiment is noisy.</b> At the clause level VADER agrees with a human reader only moderately (κ above). It misses sarcasm and reads many negative clauses as positive or neutral. That inflates every tour's level, so <i>differences between tours</i> are more trustworthy than absolute values.</li>
+      <li><b>Sentiment ≠ target.</b> “LIV does coverage better than the PGA Tour” is scored positive for both tours, because comparisons aren't split by direction.</li>
+      <li><b>Who writes on r/golf.</b> r/golf is mostly US, male, and players more than casual viewers. It is not the whole fan base, and it is not sponsors or broadcasters, who are customers too.</li>
+      <li><b>Uneven evidence.</b> PGA TOUR and LIV dominate the conversation. DP World Tour cells are often thin (hollow points) and lean on the shrinkage prior.</li>
+      <li><b>One human step.</b> The codebook groups terms by hand. Different groupings would move some scores, but every pattern is listed above, so you can see exactly which ones.</li>
+      <li><b>TGL left out.</b> TGL (the Tiger/Rory simulator league) was planned as a fifth competitor. The archive's full-text search for “TGL” kept timing out, and the 31 sentences that mention it elsewhere are too few to score, so the canvas compares four tours.</li>
+      <li><b>Point in time.</b> <span id="m-window"></span>. Events in this window (e.g. LIV's financial trouble) colour the talk.</li>
+    </ul>
+    <p class="note">Code: <span class="mono">fetch.py</span> (collect) → <span class="mono">analyze.py</span> (extract, score) → <span class="mono">build.py</span> (this page). The page recomputes every score in your browser from the embedded sentences.</p>
+  </div>
+</section>
+</main>
+
+<script>
+const D = /*__DATA__*/null;
+const TOURS = D.tours.map(t => t[0]), TNAME = Object.fromEntries(D.tours);
+const COLOR = {pga:"var(--s1)", liv:"var(--s2)", dpwt:"var(--s3)", lpga:"var(--s4)"};
+const A = D.attributes, AK = Object.fromEntries(A.map(a => [a.key, a]));
+const P0 = {...D.params};
+const st = {m: P0.prior_weight, thr: P0.polarity_threshold, mode: "score", order: "mean", all: false, hidden: new Set(), sel: null};
+const $ = id => document.getElementById(id);
+const fmt = (x, d = 2) => x.toFixed(d);
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const RED = D.rows.filter(r => !r[5]), APP = D.rows.filter(r => r[5]);
+
+function compute() {
+  const T = {};
+  for (const a of A) {
+    const c = Object.fromEntries(TOURS.map(t => [t, {pos:0, neg:0, neu:0, n:0}]));
+    for (const r of RED) {
+      const v = r[1][a.key]; if (v === undefined) continue;
+      for (const t of r[0]) { const x = c[t]; x.n++; if (v >= st.thr) x.pos++; else if (v <= -st.thr) x.neg++; else x.neu++; }
+    }
+    let P = 0, N = 0, tot = 0; for (const t of TOURS) { P += c[t].pos; N += c[t].neg; tot += c[t].n; }
+    const p0 = P + N ? P / (P + N) : .5;
+    for (const t of TOURS) {
+      const x = c[t];
+      x.score = 1 + 4 * (x.pos + st.m * p0) / (x.pos + x.neg + st.m || 1);
+      x.sov = D.reddit_sentences[t] ? x.n / D.reddit_sentences[t] : 0;
+      x.low = x.n < P0.low_evidence_n;
+    }
+    const toursOk = TOURS.filter(t => c[t].n >= 3).length;
+    T[a.key] = {cells: c, p0, total: tot, toursOk, eligible: tot >= P0.min_mentions && toursOk >= P0.min_tours};
+  }
+  return T;
+}
+
+function openings(T, keys) {
+  const com = [], gap = [];
+  for (const k of keys) {
+    const ok = TOURS.filter(t => !T[k].cells[t].low);
+    if (ok.length < 2) continue;
+    const sc = ok.map(t => T[k].cells[t].score), hi = Math.max(...sc), lo = Math.min(...sc);
+    const se = c => { const p = (c.score - 1) / 4; return 4 * Math.sqrt(p * (1 - p) / (c.pos + c.neg + st.m || 1)); };
+    const ch = T[k].cells[ok[sc.indexOf(hi)]], cl = T[k].cells[ok[sc.indexOf(lo)]];
+    const z = (hi - lo) / Math.sqrt(se(ch) ** 2 + se(cl) ** 2);
+    T[k].z = z;
+    if (hi <= P0.gap_ceiling) gap.push({k, hi, lo, ok, z, best: ok[sc.indexOf(hi)]});  // a gap outranks 'commoditized': everyone low is an opening, not table stakes
+    else if (ok.length >= 3 && hi - lo <= P0.commoditized_range && z < 1.645) com.push({k, hi, lo, ok, z});
+  }
+  com.sort((a, b) => (a.hi - a.lo) - (b.hi - b.lo));
+  return {com, gap};
+}
+
+function render() {
+  const T = compute();
+  let keys = A.filter(a => st.all || T[a.key].eligible).map(a => a.key);
+  const avg = k => TOURS.reduce((s, t) => s + T[k].cells[t].score, 0) / TOURS.length;
+  if (st.order === "mean") keys.sort((a, b) => avg(b) - avg(a));
+  drawChart(T, keys); drawTable(T, keys); drawOpenings(T, keys);
+  if (st.sel) drawEvidence(st.sel[0], st.sel[1], T);
+  drawAttrs(T);
+}
+
+function drawChart(T, keys) {
+  const svg = $("chart"), W = svg.parentElement.clientWidth, H = 440, L = 52, R = 44, TOP = 16, B = 80;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("width", W); svg.setAttribute("height", H);
+  const sov = st.mode === "sov";
+  const ymax = sov ? Math.max(0.05, ...keys.flatMap(k => TOURS.map(t => T[k].cells[t].sov))) * 1.1 : 5, ymin = sov ? 0 : 1;
+  const x = i => L + 30 + (keys.length === 1 ? (W - L - R - 30) / 2 : i * (W - L - R - 30) / (keys.length - 1));
+  const y = v => TOP + (H - TOP - B) * (1 - (v - ymin) / (ymax - ymin));
+  let s = "";
+  const ticks = sov ? [0, ymax / 4, ymax / 2, 3 * ymax / 4, ymax].map(v => +v.toFixed(3)) : [1, 2, 3, 4, 5];
+  for (const v of ticks) {
+    s += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)" ${!sov && v === 3 ? 'stroke-dasharray="4 4" stroke="var(--text-tertiary)"' : ""}/>`;
+    s += `<text x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${sov ? Math.round(v * 100) + "%" : v}</text>`;
+  }
+  s += `<text transform="translate(12 ${TOP + (H - TOP - B) / 2}) rotate(-90)" text-anchor="middle">${sov ? "share of voice" : "score (3 = neutral)"}</text>`;
+  const O = openings(T, keys);
+  keys.forEach((k, i) => {
+    const isGap = O.gap.some(g => g.k === k), isCom = O.com.some(c => c.k === k);
+    if (isGap || isCom) s += `<rect x="${x(i) - 22}" y="${TOP}" width="44" height="${H - TOP - B}" rx="4" fill="${isGap ? "var(--gap-bg)" : "var(--com-bg)"}"/>`;
+    const words = AK[k].name.split(" "), lines = [""];
+    for (const w of words) { if ((lines.at(-1) + " " + w).trim().length > 11 && lines.at(-1)) lines.push(w); else lines[lines.length - 1] = (lines.at(-1) + " " + w).trim(); }
+    s += `<text x="${x(i)}" y="${H - B + 18}" text-anchor="middle" style="font-size:11.5px;fill:var(--text-primary)">${lines.map((l, j) => `<tspan x="${x(i)}" dy="${j ? 14 : 0}">${esc(l)}</tspan>`).join("")}</text>`;
+    if (isGap || isCom) s += `<text x="${x(i)}" y="${TOP + 12}" text-anchor="middle" style="font-size:10.5px;font-weight:600">${isGap ? "GAP" : "COMMOD."}</text>`;
+  });
+  const order = ["lpga", "dpwt", "liv", "pga"];
+  for (const t of order) {
+    if (st.hidden.has(t)) continue;
+    const pts = keys.map((k, i) => [x(i), y(sov ? T[k].cells[t].sov : T[k].cells[t].score), T[k].cells[t]]);
+    const w = t === "pga" ? 3.5 : 2;
+    s += `<polyline fill="none" stroke="${COLOR[t]}" stroke-width="${w}" stroke-linejoin="round" points="${pts.map(p => p[0] + "," + p[1]).join(" ")}"/>`;
+    pts.forEach((p, i) => {
+      s += `<circle cx="${p[0]}" cy="${p[1]}" r="${t === "pga" ? 5.5 : 4.5}" fill="${p[2].low ? "var(--surface-1)" : COLOR[t]}" stroke="${p[2].low ? COLOR[t] : "var(--surface-1)"}" stroke-width="2"/>`;
+      s += `<circle cx="${p[0]}" cy="${p[1]}" r="12" fill="transparent" data-t="${t}" data-k="${keys[i]}" style="cursor:pointer"/>`;
+    });
+  }
+  svg.innerHTML = s;
+  const tip = $("tip");
+  svg.querySelectorAll("circle[data-t]").forEach(c => {
+    c.onmousemove = e => {
+      const t = c.dataset.t, k = c.dataset.k, x0 = T[k].cells[t];
+      tip.innerHTML = `<b>${TNAME[t]}</b> · ${esc(AK[k].name)}<br>score <b>${fmt(x0.score)}</b> · share of voice ${(x0.sov * 100).toFixed(1)}%<br>n = ${x0.n} (${x0.pos} positive / ${x0.neg} negative / ${x0.neu} neutral)${x0.low ? "<br><i>low evidence: mostly prior</i>" : ""}<br><span class="note">click for quotes</span>`;
+      const r = svg.getBoundingClientRect(); tip.style.display = "block";
+      tip.style.left = Math.min(e.clientX - r.left + 14, r.width - 300) + "px"; tip.style.top = (e.clientY - r.top + 14) + "px";
+    };
+    c.onmouseleave = () => tip.style.display = "none";
+    c.onclick = () => { st.sel = [c.dataset.k, c.dataset.t]; render(); $("evidence").scrollIntoView({behavior: "smooth", block: "center"}); };
+  });
+}
+
+function drawTable(T, keys) {
+  let h = `<tr><th>Attribute</th>${TOURS.map(t => `<th class="num">${TNAME[t]}</th>`).join("")}<th class="num">range</th><th class="num">pooled +share</th></tr>`;
+  for (const k of keys) {
+    const ok = TOURS.filter(t => !T[k].cells[t].low).map(t => T[k].cells[t].score);
+    h += `<tr><td>${esc(AK[k].name)}${T[k].eligible ? "" : ' <span class="tag">fails inclusion</span>'}</td>`;
+    for (const t of TOURS) {
+      const c = T[k].cells[t], sel = st.sel && st.sel[0] === k && st.sel[1] === t;
+      h += `<td class="cell ${c.low ? "low" : ""} ${sel ? "sel" : ""}" data-k="${k}" data-t="${t}">${fmt(c.score)}<small>n=${c.n} (${c.pos}+/${c.neg}−)</small></td>`;
+    }
+    h += `<td class="num">${ok.length > 1 ? fmt(Math.max(...ok) - Math.min(...ok)) : "–"}</td><td class="num">${Math.round(T[k].p0 * 100)}%</td></tr>`;
+  }
+  $("scores").innerHTML = h;
+  $("scores").querySelectorAll("td.cell").forEach(td => td.onclick = () => { st.sel = [td.dataset.k, td.dataset.t]; render(); });
+}
+
+function drawEvidence(k, t, T) {
+  const c = T[k].cells[t];
+  const rows = RED.filter(r => r[1][k] !== undefined && r[0].includes(t)).map(r => ({v: r[1][k], q: r[2], d: r[3], u: r[4]}));
+  const pos = rows.filter(r => r.v >= st.thr).sort((a, b) => b.v - a.v), neg = rows.filter(r => r.v <= -st.thr).sort((a, b) => a.v - b.v);
+  const q = r => `<div class="quote ${r.v >= st.thr ? "p" : r.v <= -st.thr ? "n" : "z"}">${esc(r.q)}<div class="m">VADER ${r.v >= 0 ? "+" : ""}${r.v.toFixed(2)} · ${r.d} · <a href="${r.u}" target="_blank" rel="noopener">source</a></div></div>`;
+  $("evidence").innerHTML = `<h3>${TNAME[t]} · ${esc(AK[k].name)}: score ${fmt(c.score)}</h3>
+  <p class="formula">1 + 4 × (${c.pos} + ${st.m}×${T[k].p0.toFixed(3)}) / (${c.pos} + ${c.neg} + ${st.m}) = ${fmt(c.score, 3)}&nbsp;&nbsp;·&nbsp;&nbsp;n = ${c.n}, of which ${c.neu} neutral</p>
+  <div class="open-grid"><div><h3>Most positive (${pos.length})</h3>${pos.slice(0, 6).map(q).join("") || '<p class="note">none</p>'}</div>
+  <div><h3>Most negative (${neg.length})</h3>${neg.slice(0, 6).map(q).join("") || '<p class="note">none</p>'}</div></div>
+  <details><summary>All ${rows.length} sentences</summary><div class="scroll">${rows.map(q).join("")}</div></details>`;
+}
+
+function drawOpenings(T, keys) {
+  const O = openings(T, keys);
+  $("com").innerHTML = O.com.length ? O.com.map(o => `<p><span class="tag com">${esc(AK[o.k].name)}</span> scores ${fmt(o.lo)}–${fmt(o.hi)} across ${o.ok.map(t => TNAME[t]).join(", ")} (spread ${fmt(o.hi - o.lo)}, z = ${o.z.toFixed(2)}). The difference is small and not statistically distinguishable, so fans don't tell the tours apart on this. It is table stakes, not a place to win.</p>`).join("")
+    : `<p class="note">No attribute passes both tests at these settings.</p>`;
+  $("gap").innerHTML = O.gap.length ? O.gap.map(o => `<p><span class="tag gap">${esc(AK[o.k].name)}</span> The best-rated tour (${TNAME[o.best]}) only reaches ${fmt(o.hi)} (≤ ${P0.gap_ceiling}). Fans are at least as negative as positive about every tour, so whoever solves it stands alone.</p>`).join("")
+    : `<p class="note">No attribute has every well-evidenced tour at or below ${P0.gap_ceiling} at these settings.</p>`;
+  const rank = keys.map(k => {
+    const ok = TOURS.filter(t => !T[k].cells[t].low && t !== "pga").map(t => T[k].cells[t].score);
+    return {k, pga: T[k].cells.pga.score, best: ok.length ? Math.max(...ok) : null, lead: ok.length ? T[k].cells.pga.score - Math.max(...ok) : 0};
+  });
+  const lead = rank.filter(r => r.lead > 0).sort((a, b) => b.lead - a.lead), lag = rank.filter(r => r.lead < -0.15).sort((a, b) => a.lead - b.lead);
+  $("pgapos").innerHTML = `<p><b>Leads the field on:</b> ${lead.map(r => `${esc(AK[r.k].name)} (+${fmt(r.lead)})`).join(", ") || "nothing"}.</p><p><b>Trails the best rival by &gt;0.15 on:</b> ${lag.map(r => `${esc(AK[r.k].name)} (${fmt(r.lead)})`).join(", ") || "nothing"}.</p>`;
+}
+
+function drawAttrs(T) {
+  let h = `<tr><th>Attribute</th><th>Built from discovered terms (sentence count)</th><th>Match patterns</th>${TOURS.map(t => `<th class="num">${TNAME[t]}</th>`).join("")}<th>Inclusion test</th></tr>`;
+  for (const a of A) {
+    const x = T[a.key];
+    h += `<tr><td><b>${esc(a.name)}</b></td><td>${a.discovered_terms.map(s => `<span class="tag">${esc(s)}</span>`).join("")}</td><td class="mono" style="font-size:11.5px">${esc(a.patterns.join(" | "))}</td>${TOURS.map(t => `<td class="num">${x.cells[t].n}</td>`).join("")}<td>${x.eligible ? "✓ pass" : "✗ fail"} <span class="note">(${x.total} mentions; ${x.toursOk}/4 tours ≥3)</span></td></tr>`;
+  }
+  $("attrs").innerHTML = h;
+}
+
+function drawTerms() {
+  const f = $("tfilter").value;
+  const rows = D.terms.filter(r => f === "all" || (f === "mapped" ? r[3] : !r[3]));
+  $("termtbl").innerHTML = `<tr><th>Term</th><th class="num">sentences</th>${TOURS.map(t => `<th class="num">${TNAME[t]}</th>`).join("")}<th>→ attribute</th></tr>` +
+    rows.map(r => `<tr><td>${esc(r[0])}</td><td class="num">${r[1]}</td>${r[2].map(v => `<td class="num">${v}</td>`).join("")}<td>${r[3] ? esc(AK[r[3]].name) : '<span class="note">–</span>'}</td></tr>`).join("");
+  const top = D.terms.slice(0, 100), mapped = top.filter(r => r[3]);
+  $("tcover").textContent = `${mapped.length} of the top 100 terms map to an attribute; ${D.terms.filter(r => r[3]).length} of ${D.terms.length} overall.`;
+}
+
+function staticParts() {
+  const nC = Object.values(D.reddit_comments).reduce((a, b) => a + b, 0), nS = Object.values(D.reddit_sentences).reduce((a, b) => a + b, 0);
+  const coded = RED.length, nApp = Object.values(D.app).reduce((a, b) => a + b.n, 0);
+  $("stats").innerHTML = [[nS.toLocaleString(), "tour-assigned r/golf sentences"], [coded.toLocaleString(), "sentences coded to an attribute"], [A.filter(a => ELIG[a.key]).length, "attributes on the canvas (" + A.length + " extracted and tested)"], [nApp, "App Store reviews (cross-check)"], [D.window[0].slice(0, 7) + " → " + D.window[1].slice(0, 7), "Reddit window"]]
+    .map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
+  $("legend").innerHTML = TOURS.map(t => `<label><input type="checkbox" checked data-t="${t}"><span class="sw" style="background:${COLOR[t]};height:${t === "pga" ? 4 : 3}px"></span>${TNAME[t]} <span class="note">(${(D.reddit_sentences[t] || 0).toLocaleString()} sentences)</span></label>`).join("");
+  $("legend").querySelectorAll("input").forEach(i => i.onchange = () => { i.checked ? st.hidden.delete(i.dataset.t) : st.hidden.add(i.dataset.t); render(); });
+  document.querySelectorAll(".lowN").forEach(e => e.textContent = P0.low_evidence_n);
+  document.querySelectorAll(".minM").forEach(e => e.textContent = P0.min_mentions);
+  document.querySelectorAll(".minT").forEach(e => e.textContent = P0.min_tours);
+  $("f-thr").textContent = P0.polarity_threshold; $("f-m").textContent = P0.prior_weight; $("f-com").textContent = P0.commoditized_range; $("f-gap").textContent = P0.gap_ceiling;
+  $("howbuilt").textContent = D.how_built;
+  $("neutral").textContent = D.neutral.words.join(", ");
+  $("added").textContent = Object.entries(D.neutral.added).map(([w, v]) => `${w} ${v}`).join(", ");
+  $("names").textContent = D.names.map(n => `${n[0]} (${n[1]})`).join(", ");
+  $("m-data").innerHTML = `<b>Main corpus:</b> r/golf comments naming each tour (${Object.entries(D.reddit_comments).map(([t, n]) => `${TNAME[t]} ${n.toLocaleString()}`).join(", ")}; a comment naming two tours counts for both) from ${D.window[0]} to ${D.window[1]}. They come from the public Arctic Shift Reddit archive, with a full-text search per tour, capped at 100 comments per tour per month so that no single news week dominates. Using one forum and one window means every tour is judged by the same crowd over the same period. <b>Cross-check:</b> Apple App Store reviews of each tour's official app (fetched ${D.fetched}). r/golf was chosen over review sites because tours, unlike products, aren't reviewed on Trustpilot or G2. Fans argue about them in forums instead.`;
+  $("m-window").textContent = `Reddit ${D.window[0]} to ${D.window[1]}, fetched ${D.fetched}`;
+  // validation
+  const V = D.validation, L = ["+", "0", "-"], cm = {};
+  for (const h of L) for (const m of L) cm[h + m] = 0;
+  V.forEach(v => cm[v.human + v.model]++);
+  const agree = L.reduce((s, l) => s + cm[l + l], 0), n = V.length, po = agree / n;
+  const pe = L.reduce((s, k) => s + (L.reduce((a, m) => a + cm[k + m], 0) / n) * (L.reduce((a, h) => a + cm[h + k], 0) / n), 0);
+  const kappa = (po - pe) / (1 - pe);
+  const pol = V.filter(v => v.human !== "0" && v.model !== "0"), dir = pol.filter(v => v.human === v.model).length;
+  $("val-summary").innerHTML = `60 coded clauses drawn at random (seed 11) were labelled by hand (+ / 0 / −) <i>before</i> looking at VADER's label. Exact agreement: <b>${agree}/60 (${Math.round(po * 100)}%)</b>, Cohen's κ = <b>${kappa.toFixed(2)}</b> (“fair”). When both call a clause polar, the direction agrees <b>${dir}/${pol.length}</b>. The dominant error is <b>missed negativity</b>: of ${L.reduce((s, m) => s + cm["-" + m], 0)} clauses a reader calls negative, VADER calls ${cm["-+"]} positive and ${cm["-0"]} neutral. Positive words inside a negative point fool it: “the commissioners have always done a piss poor job… increases to sponsorships” and “could have kept the stable job… and be better off” both score positive. So do insults that are missing from the lexicon. The bias runs upward for every tour, so absolute levels are too generous and only <i>differences between tours</i> should be read. A gap (no tour above 3.0) found despite an upward bias is, if anything, understated.`;
+  $("valtbl").innerHTML = `<tr><th>hand ↓ / VADER →</th><th class="num">+</th><th class="num">0</th><th class="num">−</th></tr>` + L.map(h => `<tr><th>${h}</th>${L.map(m => `<td class="num" style="${h === m ? "font-weight:700" : ""}">${cm[h + m]}</td>`).join("")}</tr>`).join("");
+  $("valrows").innerHTML = `<tr><th>hand</th><th>VADER</th><th>attribute</th><th>sentence</th></tr>` + V.map(v => `<tr><td>${v.human}</td><td>${v.model} <span class="note">${v.v.toFixed(2)}</span></td><td>${esc(AK[v.attr].name)}</td><td>${esc(v.q)}</td></tr>`).join("");
+  const SN = D.sensitivity; $("sens-n").textContent = SN.settings;
+  $("senstbl").innerHTML = `<tr><th>Attribute</th><th class="num">labelled gap</th><th class="num">labelled commoditized</th></tr>` +
+    A.filter(a => SN.gap[a.key] || SN.com[a.key]).sort((a, b) => ((SN.gap[b.key] || 0) * 100 + (SN.com[b.key] || 0)) - ((SN.gap[a.key] || 0) * 100 + (SN.com[a.key] || 0)))
+     .map(a => `<tr><td>${esc(a.name)}</td><td class="num">${SN.gap[a.key] || 0} / ${SN.settings}</td><td class="num">${SN.com[a.key] || 0} / ${SN.settings}</td></tr>`).join("");
+  // app store
+  const at = Object.entries(D.app);
+  $("apptbl").innerHTML = `<tr><th>App</th><th class="num">written reviews</th><th class="num">mean stars</th><th>1★…5★</th><th>dates</th><th class="num">mention tech / app</th><th class="num">mention coverage / streaming</th></tr>` +
+    TOURS.map(t => { const a = D.app[t]; if (!a) return `<tr><td>${TNAME[t]}</td><td colspan="6" class="note">no app listed in the US App Store</td></tr>`;
+      const rs = APP.filter(r => r[0].includes(t)), m = k => { const x = rs.filter(r => r[1][k] !== undefined); return x.length ? `${x.length} · ${(x.reduce((s, r) => s + r[6], 0) / x.length).toFixed(1)}★` : "–"; };
+      return `<tr><td>${TNAME[t]}</td><td class="num">${a.n}</td><td class="num">${a.mean.toFixed(2)}</td><td class="mono">${a.dist.join(" / ")}</td><td>${a.first} → ${a.last}</td><td class="num">${m("tech")}</td><td class="num">${m("coverage")}</td></tr>`; }).join("");
+}
+
+function bind() {
+  const sync = () => { $("mo").textContent = st.m; $("thro").textContent = st.thr.toFixed(2); $("m").value = st.m; $("thr").value = st.thr; $("mode").value = st.mode; $("order").value = st.order; $("all").checked = st.all; };
+  $("m").oninput = e => { st.m = +e.target.value; sync(); render(); };
+  $("thr").oninput = e => { st.thr = +e.target.value; sync(); render(); };
+  $("mode").onchange = e => { st.mode = e.target.value; render(); };
+  $("order").onchange = e => { st.order = e.target.value; render(); };
+  $("all").onchange = e => { st.all = e.target.checked; render(); };
+  $("reset").onclick = () => { Object.assign(st, {m: P0.prior_weight, thr: P0.polarity_threshold, mode: "score", order: "mean", all: false}); sync(); render(); };
+  $("tfilter").onchange = drawTerms;
+  sync();
+  let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(render, 120); });
+}
+const ELIG = Object.fromEntries(Object.entries(compute()).map(([k, v]) => [k, v.eligible]));
+staticParts(); bind(); drawTerms(); render();
+</script>
+</body>
+</html>

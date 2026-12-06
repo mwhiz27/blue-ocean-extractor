@@ -1,0 +1,668 @@
+[
+ {
+  "attr": "ownership",
+  "vader": -0.5859,
+  "tours": [
+   "pga"
+  ],
+  "q": "I\u2019m not a stan for the PGA and I think competition is good but the Saudis thought throwing money at players and then not doing ANYTHING else would be enough to ruin the PGA, it wasn\u2019t.",
+  "u": "https://www.reddit.com/r/golf/comments/1xnxric/rory_mcilroy_discusses_liv_golfs_impact_on_the/19s57x67wzd38/",
+  "human": "-",
+  "vader_label": "-"
+ },
+ {
+  "attr": "prestige",
+  "vader": 0.0,
+  "tours": [
+   "lpga"
+  ],
+  "q": "She had the putting yips and switched to left handed putting after those major wins.",
+  "u": "https://www.reddit.com/r/golf/comments/1u07gl6/has_anyone_switched_the_side_they_putt_from/oqgdsep/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "women",
+  "vader": 0.0,
+  "tours": [
+   "dpwt"
+  ],
+  "q": "Is that a world tour or your girls tour?",
+  "u": "https://www.reddit.com/r/golf/comments/1u0yzpc/hit_a_moderately_high_draw_with_driver_at_the/oqlrx4o/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "ownership",
+  "vader": 0.0,
+  "tours": [
+   "liv"
+  ],
+  "q": "so i get that people dont like that he's self-righteous, but why side with LIV and the PIF?",
+  "u": "https://www.reddit.com/r/golf/comments/1xnxric/rory_mcilroy_discusses_liv_golfs_impact_on_the/19s57oiogdtz6/",
+  "human": "-",
+  "vader_label": "0"
+ },
+ {
+  "attr": "prestige",
+  "vader": 0.0,
+  "tours": [
+   "pga"
+  ],
+  "q": "3 majors, PGA Tour and European POTY, wins on 5 different continents and top 5 major finishes in four different decades.",
+  "u": "https://www.reddit.com/r/golf/comments/1y107c8/936_of_sky_sports_fans_believe_that_rory_mcilroy/19sx40mdh2eio/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "pay",
+  "vader": 0.5267,
+  "tours": [
+   "lpga"
+  ],
+  "q": "I thought that too but 50th on the LPGA was $660k this year so the purses are much richer which may be influencing her decision.",
+  "u": "https://www.reddit.com/r/golf/comments/1xtl788/no_1_female_junior_golfer_asterisk_talley_not/19shpkcaqm3ab/",
+  "human": "+",
+  "vader_label": "+"
+ },
+ {
+  "attr": "format",
+  "vader": 0.0,
+  "tours": [
+   "pga",
+   "liv"
+  ],
+  "q": "Maybe not on topic - but I've always wanted to see 1 PGA tour event (or maybe even LIV) where each golfer has to drink either a 6 pack of beer or 2-3 cocktails throughout their round.",
+  "u": "https://www.reddit.com/r/golf/comments/1wv0bec/best_golf_tournament_ideasamenities/pd9sqr2/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "tech",
+  "vader": 0.25,
+  "tours": [
+   "pga"
+  ],
+  "q": "Golfing industry can thrive and PGA tour players can be endorsed the way they do because people buy new tech.",
+  "u": "https://www.reddit.com/r/golf/comments/1wv12d8/im_a_equipment_junkie_and_golf_fitting_is/pd84f2y/",
+  "human": "+",
+  "vader_label": "+"
+ },
+ {
+  "attr": "coverage",
+  "vader": 0.0,
+  "tours": [
+   "lpga"
+  ],
+  "q": "Watch the LPGA.",
+  "u": "https://www.reddit.com/r/golf/comments/1pdr9as/hot_take_watching_good_golfers_play_from_the_red/ns78qe3/",
+  "human": "+",
+  "vader_label": "0"
+ },
+ {
+  "attr": "team",
+  "vader": -0.6597,
+  "tours": [
+   "dpwt"
+  ],
+  "q": "Basically fucked us for guaranteed future Ryder cup captains.",
+  "u": "https://www.reddit.com/r/golf/comments/1x6hpyf/liv_accuses_dp_world_tour_of_player_interference/pgvd3jf/",
+  "human": "-",
+  "vader_label": "-"
+ },
+ {
+  "attr": "pathway",
+  "vader": 0.0258,
+  "tours": [
+   "pga"
+  ],
+  "q": "Are you saying his amateur status should depend on whether he went through Q school or retained his PGA Tour card via earnings?",
+  "u": "https://www.reddit.com/r/golf/comments/1wv5y7r/former_pro_nate_smith_is_in_the_finals_of_the_us/pd96qs2/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "coverage",
+  "vader": 0.5423,
+  "tours": [
+   "pga"
+  ],
+  "q": "Certainly, but viewers don\u2019t care about how much atlhletes make and I disagree with the assessment that it made the PGA tour \u201cbetter\u201d for fans (not you saying it but that\u2019s a common refrain).",
+  "u": "https://www.reddit.com/r/golf/comments/1t0dwub/facts/oj8kwbf/",
+  "human": "-",
+  "vader_label": "+"
+ },
+ {
+  "attr": "team",
+  "vader": 0.0,
+  "tours": [
+   "liv"
+  ],
+  "q": "Theres no legacy around the teams so they don't quite work.",
+  "u": "https://www.reddit.com/r/golf/comments/1xmle0w/why_is_liv_golf_20_even_a_thing/19s2l0dn1sdy8/",
+  "human": "-",
+  "vader_label": "0"
+ },
+ {
+  "attr": "format",
+  "vader": 0.0,
+  "tours": [
+   "liv"
+  ],
+  "q": "Future quote \"I don't mind playing 72 Holes, but that's not what I signed up for\"",
+  "u": "https://www.reddit.com/r/golf/comments/1qu42rp/bryson_torn_on_liv_rule_changes_we_didnt_sign_up/o37q1mq/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "live",
+  "vader": 0.0,
+  "tours": [
+   "pga"
+  ],
+  "q": "- all courses have local PGA pros.",
+  "u": "https://www.reddit.com/r/golf/comments/1uojtxp/am_i_crazy_for_pursuing_professional_golf_as_a/ovtabd3/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "coverage",
+  "vader": 0.5106,
+  "tours": [
+   "pga"
+  ],
+  "q": "i downloaded a DS emulator and have been playing Tiger Woods PGA Tour 2005, no ads or micro-transactions it\u2019s heaven for a \u2018mobile\u2019 game",
+  "u": "https://www.reddit.com/r/golf/comments/1sdtbz7/any_good_golf_games_on_mobile/oekybk7/",
+  "human": "+",
+  "vader_label": "+"
+ },
+ {
+  "attr": "format",
+  "vader": -0.3612,
+  "tours": [
+   "pga"
+  ],
+  "q": "I will say this \u2014 and I don\u2019t say it to discourage you \u2014 but I doubt I\u2019ll go to a big golfing event like a major again unless it\u2019s in corporate hospitality.",
+  "u": "https://www.reddit.com/r/golf/comments/1ta1fgm/pga_championship_plan_of_attack/ol6p3zv/",
+  "human": "-",
+  "vader_label": "-"
+ },
+ {
+  "attr": "tech",
+  "vader": 0.0,
+  "tours": [
+   "pga"
+  ],
+  "q": "Innovate.",
+  "u": "https://www.reddit.com/r/golf/comments/1qsdnzw/pga_ceo_rolapp_what_changes_do_you_want_to_see/o320q7j/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "global",
+  "vader": 0.0,
+  "tours": [
+   "liv"
+  ],
+  "q": "I think the only thing I would continue to do is bring golf to under served areas like AUS and asia\u2026 but also get the complications of bringing the tour there",
+  "u": "https://www.reddit.com/r/golf/comments/1vfbdoa/this_is_fine/p1p2qkj/",
+  "human": "+",
+  "vader_label": "0"
+ },
+ {
+  "attr": "prestige",
+  "vader": 0.4588,
+  "tours": [
+   "liv"
+  ],
+  "q": "Do you honestly think LIV wouldn't have offered him several times that if they had a legit chance of snapping him up?",
+  "u": "https://www.reddit.com/r/golf/comments/1xnxric/rory_mcilroy_discusses_liv_golfs_impact_on_the/19s58d1icgvsz/",
+  "human": "0",
+  "vader_label": "+"
+ },
+ {
+  "attr": "pay",
+  "vader": 0.0,
+  "tours": [
+   "pga"
+  ],
+  "q": "Then pay attention to their houses.",
+  "u": "https://www.reddit.com/r/golf/comments/1vej39g/what_a_full_season_of_professional_golf_actually/p1hho8g/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "format",
+  "vader": 0.743,
+  "tours": [
+   "pga"
+  ],
+  "q": "That being said, I don't think any of them know how to create the best events for the PGA Tour.",
+  "u": "https://www.reddit.com/r/golf/comments/1pcyobr/tiger_is_going_to_ruin_the_pgatour/ns2a3i9/",
+  "human": "-",
+  "vader_label": "+"
+ },
+ {
+  "attr": "prestige",
+  "vader": 0.0,
+  "tours": [
+   "lpga"
+  ],
+  "q": "Augusta needs an lpga masters.",
+  "u": "https://www.reddit.com/r/golf/comments/1sd0g11/a_really_cool_kickoff_to_the_entire_week_rory/oefy68h/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "coverage",
+  "vader": 0.6808,
+  "tours": [
+   "pga"
+  ],
+  "q": "Cost him a win on the PGA Tour and a fair bit of prize money, in front of all the TV cameras.",
+  "u": "https://www.reddit.com/r/golf/comments/1rit2bi/any_tips_for_the_mental_side_of_this_game/o889k7u/",
+  "human": "-",
+  "vader_label": "+"
+ },
+ {
+  "attr": "pathway",
+  "vader": 0.0,
+  "tours": [
+   "pga"
+  ],
+  "q": "But with the PGA tour dropping from 125 to 100 cards, (and having to pre-qualify for the Monday Q in some cases), and not every event having a Monday Q, the PGA tournaments end up drawing from the same pool of probably 150-200 players every week.",
+  "u": "https://www.reddit.com/r/golf/comments/1quz7ih/liv_top_10_to_receive_owgr_points/o3e2qij/",
+  "human": "-",
+  "vader_label": "0"
+ },
+ {
+  "attr": "pay",
+  "vader": 0.3182,
+  "tours": [
+   "liv"
+  ],
+  "q": "The commissioners have always done a piss poor job of dragging the body of players towards anything useful and instead mostly just got paid to ensure stability and status quo increases to sponsorships and playing opportunities for as many mules as possible.",
+  "u": "https://www.reddit.com/r/golf/comments/1q7tsa7/pga_tour_to_expand_player_equity_program_in_26/nyiyss4/",
+  "human": "-",
+  "vader_label": "+"
+ },
+ {
+  "attr": "pathway",
+  "vader": 0.2057,
+  "tours": [
+   "pga"
+  ],
+  "q": "They have no competitive disadvantage vs former pros, even the ones who had PGA TOUR cards.",
+  "u": "https://www.reddit.com/r/golf/comments/1wvaw6b/us_midam_and_amateur_status_reinstatement/pda9hvw/",
+  "human": "0",
+  "vader_label": "+"
+ },
+ {
+  "attr": "format",
+  "vader": 0.0,
+  "tours": [
+   "liv"
+  ],
+  "q": "Smith missed the cut in every non-liv event he played.",
+  "u": "https://www.reddit.com/r/golf/comments/1pcyobr/tiger_is_going_to_ruin_the_pgatour/ns43g29/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "coverage",
+  "vader": 0.0,
+  "tours": [
+   "pga"
+  ],
+  "q": "I play 50+ rounds a year, putt daily in my basement, video my swing, watch youtube golf, watch pga tour.",
+  "u": "https://www.reddit.com/r/golf/comments/1q5zsa7/tgl_is_shooting_itself_in_the_foot_with_this/ny558wv/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "format",
+  "vader": 0.34,
+  "tours": [
+   "dpwt"
+  ],
+  "q": "The season was still in its infancy, he certainly could have gotten his card that way but it was way too early to tell.",
+  "u": "https://www.reddit.com/r/golf/comments/1t12kgq/alex_fitz/ojdslmh/",
+  "human": "0",
+  "vader_label": "+"
+ },
+ {
+  "attr": "prestige",
+  "vader": 0.0516,
+  "tours": [
+   "liv"
+  ],
+  "q": "It\u2019s Phil and Bryson and the rest trying to convince people liv is relevant that bothers me.",
+  "u": "https://www.reddit.com/r/golf/comments/1se8x13/who_would_be_the_least_popular_2026_masters/oeo4kv3/",
+  "human": "-",
+  "vader_label": "+"
+ },
+ {
+  "attr": "entertain",
+  "vader": -0.6597,
+  "tours": [
+   "liv"
+  ],
+  "q": "Repeating battles about LIV is boring and played out at this point, I\u2019m merely pointing out it does look like there is something to be said for golf demand in places like Melbourne and South Africa.",
+  "u": "https://www.reddit.com/r/golf/comments/1x00pa7/herzig_breaking_jon_rahm_will_not_be/pegpk5a/",
+  "human": "-",
+  "vader_label": "-"
+ },
+ {
+  "attr": "women",
+  "vader": 0.0,
+  "tours": [
+   "lpga"
+  ],
+  "q": "The other girls never considered trying, they pursued law degrees and other careers.",
+  "u": "https://www.reddit.com/r/golf/comments/1y12vcy/amazing_young_golfers_who_didnt_go_farther_with/19syemt7asc00/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "format",
+  "vader": 0.0772,
+  "tours": [
+   "liv"
+  ],
+  "q": "LIV required mandatory participation in *all* 14 events, and 9 of these were scattered over Asia, the Middle East, Europe, Africa and Latin America.",
+  "u": "https://www.reddit.com/r/golf/comments/1wv4ph4/has_dustin_johnson_faded_into_obscurity/pdbnxkx/",
+  "human": "0",
+  "vader_label": "+"
+ },
+ {
+  "attr": "coverage",
+  "vader": 0.0,
+  "tours": [
+   "lpga"
+  ],
+  "q": "Maybe that will change and this will help it, but there's only so much TGL people are going to watch.",
+  "u": "https://www.reddit.com/r/golf/comments/1q5oig9/the_lpga_alongside_tmrw_sports_announces_the/ny1imve/",
+  "human": "-",
+  "vader_label": "0"
+ },
+ {
+  "attr": "pathway",
+  "vader": 0.3818,
+  "tours": [
+   "pga"
+  ],
+  "q": "And how that promotion works for them isn\u2019t clear.",
+  "u": "https://www.reddit.com/r/golf/comments/1xonop5/liv_golf_officially_winding_down_liv_lawyers/19s6rl39j1a5c/",
+  "human": "-",
+  "vader_label": "+"
+ },
+ {
+  "attr": "pay",
+  "vader": 0.0,
+  "tours": [
+   "liv"
+  ],
+  "q": "Could\u2019ve taken LIV money and faded like Westwood and Poulter but instead knew his pedigree and stayed competing.",
+  "u": "https://www.reddit.com/r/golf/comments/1qtdmhw/lets_go_rosy/o327q8l/",
+  "human": "-",
+  "vader_label": "0"
+ },
+ {
+  "attr": "pathway",
+  "vader": 0.0,
+  "tours": [
+   "pga",
+   "dpwt"
+  ],
+  "q": "Thats exactly what this is just European tour, Top 10 on DPWT get PGAT cards",
+  "u": "https://www.reddit.com/r/golf/comments/1xoxjve/report_dpwt_informs_bryson_dechambeau_hes_got/19s785diw0gjn/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "prestige",
+  "vader": 0.0,
+  "tours": [
+   "pga"
+  ],
+  "q": "Like Jack, he would probably just play the tournaments considered majors, like the US Senior Open and the PGA.",
+  "u": "https://www.reddit.com/r/golf/comments/1pcanf9/tiger_on_playing_champions_tour/nrwm5se/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "coverage",
+  "vader": 0.0,
+  "tours": [
+   "pga"
+  ],
+  "q": "Our yips and their yips are a completely different world, but you may be correct, I\u2019m just going off what the announcer said.",
+  "u": "https://www.reddit.com/r/golf/comments/1s9uqxw/this_is_her_routine_not_an_april_fools_joke/odycwjv/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "pay",
+  "vader": 0.6249,
+  "tours": [
+   "liv"
+  ],
+  "q": "They could have kept the stable, albeit less money, \u201cjob\u201d and stayed on the tour and be better off today.",
+  "u": "https://www.reddit.com/r/golf/comments/1xo039y/liv20_relaunch_is_dead_in_the_water_new_investors/19s5c1sb4row0/",
+  "human": "-",
+  "vader_label": "+"
+ },
+ {
+  "attr": "pathway",
+  "vader": 0.0,
+  "tours": [
+   "liv"
+  ],
+  "q": "I mean there's only a handful of liv players that can even keep their card each year, so whatever.",
+  "u": "https://www.reddit.com/r/golf/comments/1q8lhgg/brooks_koepka_applies_for_reinstatement_to_pga/nyp0q9c/",
+  "human": "-",
+  "vader_label": "0"
+ },
+ {
+  "attr": "pay",
+  "vader": 0.4404,
+  "tours": [
+   "liv"
+  ],
+  "q": "Good thing about volunteering for LIV is you didn't have to pay to be a volunteer.",
+  "u": "https://www.reddit.com/r/golf/comments/1w4my3x/first_and_likely_last_liv_golf_experience/p79i6h2/",
+  "human": "+",
+  "vader_label": "+"
+ },
+ {
+  "attr": "entertain",
+  "vader": 0.4019,
+  "tours": [
+   "lpga"
+  ],
+  "q": "Thought Golf channel and LPGA were being fuck sticks but hey, you\u2019ve entertained me up til now.",
+  "u": "https://www.reddit.com/r/golf/comments/1ty54q5/wtf_lpga/oq1291b/",
+  "human": "+",
+  "vader_label": "+"
+ },
+ {
+  "attr": "coverage",
+  "vader": -0.296,
+  "tours": [
+   "pga"
+  ],
+  "q": "Sky Sports covers more of the other tours that US coverage doesn't with basically non stop coverage of PGA tour events starting early Thursday morning.",
+  "u": "https://www.reddit.com/r/golf/comments/1s9q9r4/how_do_you_watch_the_pga_in_canada/odqmq06/",
+  "human": "+",
+  "vader_label": "-"
+ },
+ {
+  "attr": "global",
+  "vader": 0.0,
+  "tours": [
+   "pga"
+  ],
+  "q": "Since winning the Open, Cam Smith has won...the Australian PGA.",
+  "u": "https://www.reddit.com/r/golf/comments/1pf09i8/can_we_stop_with_the_xgolfer_is_washed_up_posts/nsge7k7/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "stars",
+  "vader": -0.128,
+  "tours": [
+   "liv"
+  ],
+  "q": "LIV stars is the ultimate oxymoron",
+  "u": "https://www.reddit.com/r/golf/comments/1rkuh2g/jon_rahm_pays_for_jet_to_rescue_seven_liv_stars/o8o12nu/",
+  "human": "-",
+  "vader_label": "-"
+ },
+ {
+  "attr": "pay",
+  "vader": -0.684,
+  "tours": [
+   "pga",
+   "liv"
+  ],
+  "q": "He has defended the larger purses because he isn\u2019t dumb and the whole point of the larger purses was a strategic response by the PGA to LIV, not a proactive statement.",
+  "u": "https://www.reddit.com/r/golf/comments/1xnxric/rory_mcilroy_discusses_liv_golfs_impact_on_the/19s6ai2h9wmwz/",
+  "human": "0",
+  "vader_label": "-"
+ },
+ {
+  "attr": "pathway",
+  "vader": 0.0,
+  "tours": [
+   "lpga"
+  ],
+  "q": "Like a Korn Ferry or LPGA event",
+  "u": "https://www.reddit.com/r/golf/comments/1pe5g92/win_the_lottery_make_the_champions_tour/nsa27lg/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "entertain",
+  "vader": 0.6368,
+  "tours": [
+   "liv"
+  ],
+  "q": "Everyone loves a redemption story, no one cares about the mules on the tour that\u2019s why it\u2019s so interesting that one of the LIV guys is back.",
+  "u": "https://www.reddit.com/r/golf/comments/1qsk77g/the_cbs_hero_worship_of_koepka_is_disgusting/o2yxgji/",
+  "human": "+",
+  "vader_label": "+"
+ },
+ {
+  "attr": "coverage",
+  "vader": 0.0,
+  "tours": [
+   "pga"
+  ],
+  "q": "The PGA Tour and NBC and American media in general have so many people brainwashed into thinking that all of these ad breaks are necessary.",
+  "u": "https://www.reddit.com/r/golf/comments/1q4ny14/getting_deep_in_the_process/ny3tpkj/",
+  "human": "-",
+  "vader_label": "0"
+ },
+ {
+  "attr": "team",
+  "vader": -0.3612,
+  "tours": [
+   "pga"
+  ],
+  "q": "I do think the fact that you're forgetting there already *is* a team golf event on the PGA tour speaks to how forgettable the Zurich Classic is (or was, before Rory entered in it last year).",
+  "u": "https://www.reddit.com/r/golf/comments/1rkbhgc/tom_kim_tom_sim_tom_him_comes_through_for_jupiter/o8mj1bn/",
+  "human": "-",
+  "vader_label": "-"
+ },
+ {
+  "attr": "format",
+  "vader": 0.0,
+  "tours": [
+   "lpga"
+  ],
+  "q": "These were also basically the only events Wie West played at this time due to the LPGA\u2019s requirement for its members to be at least 18.",
+  "u": "https://www.reddit.com/r/golf/comments/1u6neyh/datagolf_womens_ranking_update/ortv2zh/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "team",
+  "vader": -0.3818,
+  "tours": [
+   "liv"
+  ],
+  "q": "* You cannot separate LIV the league from LIV the Saudi vehicle for a hostile takeover of an American sport, from the atrocities masquerading as human beings that were funding it.",
+  "u": "https://www.reddit.com/r/golf/comments/1t0yk8n/why_iswas_the_pga_so_mad_at_the_golfers_that/ojclm8q/",
+  "human": "-",
+  "vader_label": "-"
+ },
+ {
+  "attr": "prestige",
+  "vader": 0.0,
+  "tours": [
+   "pga"
+  ],
+  "q": "For me, the team aspect of golf doesn\u2019t work\u2026 except in the setting where they actually represent something (Ryder cup, presidents cup, etc.).",
+  "u": "https://www.reddit.com/r/golf/comments/1vfbdoa/this_is_fine/p1ut72w/",
+  "human": "-",
+  "vader_label": "0"
+ },
+ {
+  "attr": "ownership",
+  "vader": -0.5574,
+  "tours": [
+   "pga",
+   "liv"
+  ],
+  "q": "Basically the PIF would have kept putting money into LIV for a while, and the PGA got saved by the Iran war and disruption to oil markets.",
+  "u": "https://www.reddit.com/r/golf/comments/1t0yk8n/why_iswas_the_pga_so_mad_at_the_golfers_that/ojckowa/",
+  "human": "0",
+  "vader_label": "-"
+ },
+ {
+  "attr": "pay",
+  "vader": 0.6808,
+  "tours": [
+   "pga",
+   "liv"
+  ],
+  "q": "Also - it's the PGAt teabagging LIV and rubbing it in their face they got one of their stars to rip up their guaranteed money contract, pay a huge fine and lose out on tens of millions in future earnings (player equity fund) to agree to come back to a tour for 0$ guaranteed.",
+  "u": "https://www.reddit.com/r/golf/comments/1qsk77g/the_cbs_hero_worship_of_koepka_is_disgusting/o2znzxa/",
+  "human": "-",
+  "vader_label": "+"
+ },
+ {
+  "attr": "pay",
+  "vader": 0.0,
+  "tours": [
+   "liv"
+  ],
+  "q": "Joined LIV, cashed out and retired.",
+  "u": "https://www.reddit.com/r/golf/comments/1uz87hm/is_there_a_bigger_what_if_than_mito_pereira_at/oy5abk2/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "format",
+  "vader": 0.0,
+  "tours": [
+   "liv",
+   "dpwt"
+  ],
+  "q": "In 2025, Rahm played 13 LIV events, 4 majors and 3 DP World Tour events for a total of 20 events.",
+  "u": "https://www.reddit.com/r/golf/comments/1rjp8w8/jon_rahm_dp_world_tour_extorting_players_with_6/o8f2pab/",
+  "human": "0",
+  "vader_label": "0"
+ },
+ {
+  "attr": "format",
+  "vader": 0.0,
+  "tours": [
+   "pga"
+  ],
+  "q": "Had that oil money been coming from somewhere like Malaysia (where the PGA Tour had already experimented with its own tournament for several years, mind you) I'd see a lot more cooperation.",
+  "u": "https://www.reddit.com/r/golf/comments/1pcyobr/tiger_is_going_to_ruin_the_pgatour/ns2bwg9/",
+  "human": "0",
+  "vader_label": "0"
+ }
+]
